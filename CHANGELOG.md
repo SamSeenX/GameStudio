@@ -2,6 +2,14 @@
 
 Chronological record of milestones and changes.
 
+## [0.4.0] — Default `/` Landing + `/play/` Game Route
+
+### Added
+- Cross-platform `scripts/build-web.js` and `npm run build:web` script placing landing at `dist/` (`/`) and the game at `dist/play/` (`/play/`)
+- `BUILD_TARGET=web` support in `vite.config.js` (`base: '/play/'`, `outDir: 'dist/play'`)
+- Prominent **▶ Play Now** button pointing to `/play/` in the landing hero (`landing/index.html`)
+- Updated `RULES.md`, `AGENTS.md`, `README.md`, `BRAIN.md`, and `SCOPE.md` to establish `/` + `/play/` as the default web layout
+
 ## [0.3.0] — Cozy Pastel Landing Page & SSG Instructions
 
 ### Added

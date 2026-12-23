@@ -60,12 +60,12 @@ These rules apply to every project built from this template.
   5. Delete the merged feature branch (`git branch -d feature/<short-name>`).
 - **If GitHub Remote Exists:** Push `main` and tags only when the user asks, or use a PR flow if configured.
 
-## 8. Web Pages & Landing Pages (`ssg.samseen.dev`)
+## 8. Web Pages & Default `/` + `/play/` Layout (`ssg.samseen.dev`)
 
-- Whenever the user asks for a **landing page**, **instructions page**, **devlog**, or **any companion website** for a game, use **[Vanilla SSG by SamSeen](https://ssg.samseen.dev)** (`https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen`).
-- Place the static site inside `landing/` (remove `landing/.git` and keep `landing/node_modules/` and `landing/dist/` in `.gitignore`).
-- Keep the site playful, warm, and mobile-friendly unless the user asks for a different mood.
-- If publishing the game on the same domain, serve the landing page from `/` and the playable game from `/play/` using `BUILD_TARGET=web` / `base: '/play/'`.
+- By default, every game ships with a **simple, cozy landing page at `/`** built with **[Vanilla SSG by SamSeen](https://ssg.samseen.dev)** (`https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen`) inside `landing/`, featuring a big **Play Now** button pointing to `/play/`.
+- Keep `npm run dev` launching the game directly for fast iteration, and use `npm run build:web` to bundle the landing page into `dist/` and the game into `dist/play/` (`BUILD_TARGET=web`, `base: '/play/'`).
+- Only skip or change this `/` + `/play/` structure when the user explicitly asks to change it.
+- Remove `landing/.git` and keep `landing/node_modules/` and `landing/dist/` in `.gitignore`. Keep the visual tone playful, cozy, and mobile-friendly unless the user requests another mood.
 
 ## 9. Progressive Education & Communication
 

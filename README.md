@@ -51,8 +51,9 @@ A beginner-friendly, performance-first game-making template built for Vite, Thre
 
 ## Scripts
 
-- `npm run dev` — Start local Vite dev server
-- `npm run build` — Build production bundle into `dist/`
+- `npm run dev` — Start the game directly on the local Vite dev server (fast testing)
+- `npm run build` — Build standalone game bundle into `dist/`
+- `npm run build:web` — Build cozy landing page into `dist/` (`/`) and the game into `dist/play/` (`/play/`)
 - `npm run preview` — Preview the production build locally
 
 ## License
