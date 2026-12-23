@@ -18,8 +18,7 @@ export function getSeoMetaHtml({
 
   return `  <!-- Search Engine Directives -->
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#fff8f0">
 
   <!-- Canonical & OpenGraph -->
   <link rel="canonical" href="${fullUrl}">
@@ -30,13 +29,13 @@ export function getSeoMetaHtml({
   <meta property="og:description" content="${cleanDesc}">
   <meta property="og:url" content="${fullUrl}">
   <meta property="og:image" content="${image}">
-  <meta property="og:image:width" content="256">
-  <meta property="og:image:height" content="256">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/png">
-  <meta property="og:image:alt" content="${SITE_NAME} Emblem">
+  <meta property="og:image:alt" content="${SITE_NAME} Social Preview Card">
 
-  <!-- Twitter Compact Card (Side-by-Side Thumbnail) -->
-  <meta name="twitter:card" content="summary">
+  <!-- Twitter Large Image Card -->
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${cleanTitle}">
   <meta name="twitter:description" content="${cleanDesc}">
   <meta name="twitter:image" content="${image}">
