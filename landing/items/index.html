@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Items Collection & Architecture Guides | VanillaSSG</title>
+  <meta name="description" content="Explore the full collection of static site architecture guides, SEO techniques, and best practices.">
+    <!-- Search Engine Directives -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+
+  <!-- Canonical & OpenGraph -->
+  <meta property="og:site_name" content="GameStudio by SamSeen">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Items Collection & Architecture Guides | VanillaSSG">
+  <meta property="og:description" content="Explore the full collection of static site architecture guides, SEO techniques, and best practices.">
+  <meta property="og:url" content="https://samseenx.github.io/GameStudio/items/">
+  <meta property="og:image" content="https://samseenx.github.io/GameStudio/og-thumbnail.png">
+  <meta property="og:image:width" content="256">
+  <meta property="og:image:height" content="256">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="GameStudio by SamSeen Emblem">
+
+  <!-- Twitter Compact Card (Side-by-Side Thumbnail) -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Items Collection & Architecture Guides | VanillaSSG">
+  <meta name="twitter:description" content="Explore the full collection of static site architecture guides, SEO techniques, and best practices.">
+  <meta name="twitter:image" content="https://samseenx.github.io/GameStudio/og-thumbnail.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script>(function(){var b={paper:'#f4f3ef',expressive:'#eef4f2',graphite:'#111518'},c={paper:'light',expressive:'light',graphite:'dark'},t='paper';try{var s=localStorage.getItem('app-theme');if(s&&b[s])t=s;else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='graphite';}catch(e){}var r=document.documentElement;r.dataset.ui=t;r.style.backgroundColor=b[t];r.style.colorScheme=c[t];})();</script>
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="canonical" href="https://samseenx.github.io/GameStudio/items/">
+
+  <!-- Agentic Resource Discovery & LLM Directives -->
+  <link rel="ard" type="application/json" href="https://samseenx.github.io/GameStudio/.well-known/ard.json">
+  <link rel="alternate" type="text/plain" href="https://samseenx.github.io/GameStudio/llms.txt" title="LLM Content Manifest">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://samseenx.github.io/GameStudio/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Items",
+      "item": "https://samseenx.github.io/GameStudio/items/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="header-container">
+    <a href="/" class="brand-logo" aria-label="GameStudio by SamSeen Home">
+      <span aria-hidden="true" style="font-size: 20px;">🎮</span>
+      <span class="logo-text">GameStudio</span>
+    </a>
+    <nav id="site-nav" class="site-nav" aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li><a href="/about.html" class="nav-link">About</a></li>
+        <li><a href="/changelog.html" class="nav-link">Changelog</a></li>
+        <li><a href="https://github.com/SamSeenX/GameStudio" class="nav-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="theme-switcher-pill" role="group" aria-label="Pastel Theme Switcher">
+        <button type="button" class="theme-swatch-btn" data-theme="paper" title="Peach Cream" aria-label="Switch to Peach Cream theme" aria-pressed="true" style="--swatch-bg: #ffd6ba; --swatch-accent: #e86387;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="expressive" title="Mint Matcha" aria-label="Switch to Mint Matcha theme" aria-pressed="false" style="--swatch-bg: #c6f3df; --swatch-accent: #2ea87f;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="graphite" title="Lavender Cloud" aria-label="Switch to Lavender Cloud theme" aria-pressed="false" style="--swatch-bg: #e8dfff; --swatch-accent: #7f63d8;"></button>
+      </div>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </div>
+</header>
+  <main class="container">
+    <header class="page-header">
+      <h1>Items Collection</h1>
+      <p style="color: var(--text-secondary);">Browse pre-rendered architectural guides and high-performance vanilla patterns.</p>
+    </header>
+    <div class="features-grid">
+      <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+          <span class="ledger-meta" style="margin-bottom: 0;">Architecture</span>
+          <span style="color: var(--text-secondary); font-size: 0.75rem;">1 min read</span>
+        </div>
+        <h3><a href="/items/item-one/">Zero Hydration Architecture</a></h3>
+        <p>Why shipping pure HTML beats waiting for mega-bundles to hydrate.</p>
+        <a href="/items/item-one/" class="btn btn-primary" style="margin-top: 1rem;">Read Guide &rarr;</a>
+      </div>
+      <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+          <span class="ledger-meta" style="margin-bottom: 0;">Best Practices</span>
+          <span style="color: var(--text-secondary); font-size: 0.75rem;">1 min read</span>
+        </div>
+        <h3><a href="/items/item-three/">The Sub-200-Line Codebase Rule</a></h3>
+        <p>Modular simplicity that keeps your codebase clean and AI-friendly.</p>
+        <a href="/items/item-three/" class="btn btn-primary" style="margin-top: 1rem;">Read Guide &rarr;</a>
+      </div>
+      <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+          <span class="ledger-meta" style="margin-bottom: 0;">Monetization & SEO</span>
+          <span style="color: var(--text-secondary); font-size: 0.75rem;">1 min read</span>
+        </div>
+        <h3><a href="/items/item-two/">Google AdSense & SEO Optimization</a></h3>
+        <p>Guarantee crawler indexing and eliminate ad container layout shifts.</p>
+        <a href="/items/item-two/" class="btn btn-primary" style="margin-top: 1rem;">Read Guide &rarr;</a>
+      </div>
+      <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+          <span class="ledger-meta" style="margin-bottom: 0;">Design System</span>
+          <span style="color: var(--text-secondary); font-size: 0.75rem;">Interactive</span>
+        </div>
+        <h3><a href="/ui-ux-playbook.html">UI/UX &amp; Theming Playbook</a></h3>
+        <p>Tonal surface depth, 3-style data-ui theming, primary vs secondary accent rules, and accessible custom controls.</p>
+        <a href="/ui-ux-playbook.html" class="btn btn-primary" style="margin-top: 1rem;">Open Playbook &rarr;</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span aria-hidden="true">🎮</span>
+        <span>GameStudio by SamSeen</span>
+      </div>
+      <p class="footer-tagline">A cozy starter kit for making fast, fun games.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer Navigation">
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/changelog.html">Changelog</a>
+      <a href="https://ssg.samseen.dev" target="_blank" rel="noopener noreferrer">VanillaSSG ↗</a>
+      <a href="https://github.com/SamSeenX/GameStudio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-credit">
+      <span>&copy; 2026 GameStudio by SamSeen. Made with care for young builders.</span>
+    </p>
+    <div class="footer-legal">
+      <a href="https://github.com/SamSeenX/ZenIMG" target="_blank" rel="noopener noreferrer">ZenIMG ↗</a>
+      <a href="https://github.com/SamSeenX/GameStudio/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License ↗</a>
+    </div>
+  </div>
+</footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

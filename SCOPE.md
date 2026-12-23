@@ -9,6 +9,7 @@ Defines what belongs in this project right now, what comes next, and what stays 
 - Fixed-timestep game loop with clamped delta time
 - Keyboard input handler (WASD / Arrow keys + `F3` stats toggle)
 - Mobile on-screen controls (virtual analog joystick + tappable `Stats` button)
+- Cozy pastel landing page in `landing/` powered by [Vanilla SSG by SamSeen](https://ssg.samseen.dev)
 - On-screen FPS, frame time, draw call, and triangle counter (`F3`)
 - Global error overlay and HTML sanitizer helper
 - Recursive Three.js `.dispose()` helper

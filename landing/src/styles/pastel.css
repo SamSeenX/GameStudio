@@ -1,0 +1,161 @@
+/* Cozy playful surface polish for GameStudio by SamSeen */
+body {
+  background-image:
+    radial-gradient(rgba(232, 99, 135, 0.12) 1.5px, transparent 1.5px),
+    radial-gradient(rgba(255, 179, 107, 0.16) 1.5px, transparent 1.5px);
+  background-size: 34px 34px;
+  background-position: 0 0, 17px 17px;
+}
+
+h1, h2, h3, .logo-text, .btn, .play-step__num {
+  font-family: var(--font-display);
+}
+
+.site-header {
+  border-bottom: 2px dashed var(--color-border);
+}
+
+.cozy-hero {
+  text-align: center;
+  padding: 56px 16px 28px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.cozy-sticker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: var(--color-accent-2-soft);
+  color: var(--color-accent-2-ink);
+  border: 2px solid rgba(125, 79, 10, 0.14);
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  transform: rotate(-1.5deg);
+}
+
+.cozy-hero h1 {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  line-height: 1.1;
+  color: var(--color-ink);
+  margin-bottom: 16px;
+}
+
+.cozy-hero p {
+  font-size: 1.12rem;
+  color: var(--color-muted);
+  max-width: 600px;
+  margin: 0 auto 28px;
+}
+
+.cozy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.cozy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 24px;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  border: 2px solid rgba(59, 46, 63, 0.1);
+  box-shadow: 0 4px 0 rgba(59, 46, 63, 0.12);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.cozy-btn:hover { transform: translateY(-3px); box-shadow: 0 7px 0 rgba(59, 46, 63, 0.12); }
+.cozy-btn:active { transform: translateY(2px); box-shadow: 0 2px 0 rgba(59, 46, 63, 0.12); }
+.cozy-btn--primary { background: var(--color-accent); color: #fff; }
+.cozy-btn--primary:hover { color: #fff; background: var(--color-accent-hover); }
+.cozy-btn--mint { background: var(--color-mint); color: var(--color-mint-ink); }
+.cozy-btn--mint:hover { color: var(--color-mint-ink); }
+
+.cozy-pills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  margin: 18px 0 48px;
+}
+
+.cozy-pill-card {
+  background: var(--color-surface);
+  border: var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--card-shadow);
+  padding: 18px 16px;
+  text-align: center;
+}
+
+.cozy-pill-card strong { display: block; font-family: var(--font-display); font-size: 1.45rem; color: var(--color-accent); }
+.cozy-pill-card span { font-size: 0.9rem; color: var(--color-muted); }
+.cozy-section-title { text-align: center; font-size: 1.9rem; margin-bottom: 8px; }
+.cozy-section-sub { text-align: center; color: var(--color-muted); margin-bottom: 28px; }
+
+.cozy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-bottom: 52px;
+}
+
+.cozy-card {
+  background: var(--color-surface);
+  border: var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--card-shadow);
+  padding: 22px;
+  transition: transform var(--transition-fast);
+}
+
+.cozy-card:hover {
+  transform: translateY(-4px) rotate(-0.4deg);
+}
+
+.cozy-card--peach { background: #fff1e6; }
+.cozy-card--butter { background: #fff8d6; }
+.cozy-card--mint { background: #e8faf2; }
+.cozy-card--lavender { background: #f1ebff; }
+.cozy-card--berry { background: #ffebf1; }
+.cozy-card--sky { background: #e8f5ff; }
+
+.cozy-card__emoji { font-size: 1.8rem; margin-bottom: 8px; }
+.cozy-card h3 { font-size: 1.2rem; margin-bottom: 6px; }
+.cozy-card p { font-size: 0.96rem; color: var(--color-muted); }
+
+.play-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.play-step {
+  background: var(--color-surface);
+  border: var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--card-shadow);
+  padding: 20px;
+}
+
+.play-step__num {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--color-accent-soft);
+  color: var(--color-accent-soft-ink);
+  font-weight: 700;
+  margin-bottom: 10px;
+}

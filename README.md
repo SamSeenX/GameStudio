@@ -36,6 +36,7 @@ A beginner-friendly, performance-first game-making template built for Vite, Thre
 | **"build it"** | Runs `npm run build` into `dist/` and checks for zero errors |
 | **"check speed"** | Audits FPS, draw calls, culling, disposal, and file lengths |
 | **"make art"** | Uses [ZenIMG](https://github.com/SamSeenX/ZenIMG) for icons, UI graphics, sprites, and textures |
+| **"make a website"** / **"landing page"** | Uses [Vanilla SSG by SamSeen](https://ssg.samseen.dev) inside `landing/` for game landing or instructions pages |
 | **"fix it"** | Finds the bug, explains the cause in one line, fixes it, and re-tests |
 | **"teach me"** | Recaps the game dev concepts used and logs one short lesson in `LEARN.md` |
 

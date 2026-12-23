@@ -33,5 +33,6 @@ Also consult these guides when relevant:
 - **"build it"**: Run `npm run build` and report success/errors and bundle size.
 - **"check speed"**: Audit FPS, draw calls, culling, disposal, and file sizes (under 200 lines). Report the biggest bottleneck first.
 - **"make art"**: Use [ZenIMG](https://github.com/SamSeenX/ZenIMG) for icons, UI graphics, logos, 2D sprites, and textures. Never use Nano Banana or paid image generation AI unless the user explicitly demands it.
+- **"make a website" / "landing page"**: Use [Vanilla SSG by SamSeen](https://ssg.samseen.dev) (`https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen`) inside `landing/` to build fast static landing, instructions, or showcase pages for the game.
 - **"fix it"**: Read the error, explain the root cause in one line, fix it cleanly, and verify with `npm run build`.
 - **"teach me"**: Summarize the game dev concepts used in recent work and append one short entry to `LEARN.md`.

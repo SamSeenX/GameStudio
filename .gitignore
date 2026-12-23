@@ -1,5 +1,7 @@
 node_modules/
 dist/
+landing/node_modules/
+landing/dist/
 dist-ssr/
 *.local
 .DS_Store

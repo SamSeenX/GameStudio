@@ -2,6 +2,13 @@
 
 Chronological record of milestones and changes.
 
+## [0.3.0] — Cozy Pastel Landing Page & SSG Instructions
+
+### Added
+- Companion static landing page in `landing/` built with [Vanilla SSG by SamSeen](https://ssg.samseen.dev)
+- Playful cozy pastel palette (Peach Cream default, Mint Matcha, and Lavender Cloud) with rounded `Fredoka` + `Nunito` typography
+- Instructions in `RULES.md`, `AGENTS.md`, and `README.md` to use `ssg.samseen.dev` for any game landing, instructions, or companion web pages
+
 ## [0.2.0] — Mobile On-Screen Controls
 
 ### Added

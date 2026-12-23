@@ -60,7 +60,14 @@ These rules apply to every project built from this template.
   5. Delete the merged feature branch (`git branch -d feature/<short-name>`).
 - **If GitHub Remote Exists:** Push `main` and tags only when the user asks, or use a PR flow if configured.
 
-## 8. Progressive Education & Communication
+## 8. Web Pages & Landing Pages (`ssg.samseen.dev`)
+
+- Whenever the user asks for a **landing page**, **instructions page**, **devlog**, or **any companion website** for a game, use **[Vanilla SSG by SamSeen](https://ssg.samseen.dev)** (`https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen`).
+- Place the static site inside `landing/` (remove `landing/.git` and keep `landing/node_modules/` and `landing/dist/` in `.gitignore`).
+- Keep the site playful, warm, and mobile-friendly unless the user asks for a different mood.
+- If publishing the game on the same domain, serve the landing page from `/` and the playable game from `/play/` using `BUILD_TARGET=web` / `base: '/play/'`.
+
+## 9. Progressive Education & Communication
 
 - **TLDR First:** Every reply starts with 2 to 3 concise bullets before details.
 - **Playable First:** Build the smallest playable version first (move, goal, restart) before polishing menus or particles.
