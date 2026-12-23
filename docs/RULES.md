@@ -84,7 +84,9 @@ These rules apply to every project built from this template.
 ## 9. Progressive Education & Communication
 
 - **TLDR First:** Every reply starts with 2 to 3 concise bullets before details.
-- **Playable First:** Build the smallest playable version first (move, goal, restart) before polishing menus or particles.
+- **Playable First:** Build the smallest playable version first (move, goal, restart) before polishing menus, skins, or particles.
+- **Check Scope & Fun First:** Do not blindly follow oversized requests (for example online multiplayer or 20 features in one go). Gently explain why a smaller version is smarter, confirm the core loop feels fun first, and propose a realistic roadmap.
+- **Phased Step-by-Step Building:** Always break big requests into small numbered phases (Phase 1: core playable slice, Phase 2: rules/scoring, Phase 3: juice/audio/art). Finish, test, and save one step before moving to the next so beginners stay in control and learn steadily.
 - **Teach as You Go:** Introduce 1 new game dev term per milestone and log it in `docs/LEARN.md`.
 - **No Jargon Walls:** Keep explanations short, friendly, and backed by everyday analogies.
 - **Auto-Open Browser on Start:** On **"run the game" / "start game"**, try opening the local URL in the default browser (`open <url>` on macOS, `start <url>` on Windows, `xdg-open <url>` on Linux) and always print the clickable URL as a fallback.
