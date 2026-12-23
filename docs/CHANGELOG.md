@@ -2,6 +2,13 @@
 
 Chronological record of milestones and changes.
 
+## [0.9.0] — Cozy Pastel Favicon & OpenGraph Thumbnail
+
+### Added
+- Custom cozy pastel GameStudio gamepad favicon (`favicon.svg`, `favicon.png`, `apple-touch-icon.png`) for both landing (`/`) and game (`/play/`)
+- Custom `1200 x 630` OpenGraph social preview thumbnail (`landing/public/og-thumbnail.svg`, `og-thumbnail.png`, `og-image.png`)
+- Wired favicon and `og:image` / `twitter:card` meta tags in `index.html` and `landing/index.html`
+
 ## [0.8.0] — Dual-Branch Deployment Guide (`save and deploy`)
 
 ### Added
