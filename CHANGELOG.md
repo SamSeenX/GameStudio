@@ -2,6 +2,15 @@
 
 Chronological record of milestones and changes.
 
+## [0.2.0] — Mobile On-Screen Controls
+
+### Added
+- Virtual analog joystick (`src/ui/touchControls.js`) using Pointer Events for multi-touch mobile play and desktop mouse testing
+- Tappable `Stats` button to toggle the performance overlay without needing `F3`
+- Dedicated mobile control styles (`src/styles/touch.css`) with safe-area insets and `touch-action: none`
+- Blended virtual axis support in `src/core/input.js` and true analog speed scaling in `src/game/player.js`
+- `viewport-fit=cover` in `index.html` for notched phones
+
 ## [0.1.0] — Initial Template
 
 ### Added

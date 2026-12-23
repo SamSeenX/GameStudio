@@ -11,6 +11,7 @@ Your personal log of real game development terms learned while building with Gam
 - **Seeded Random (PRNG)** — A fake-random number generator controlled by a seed word or number. Same seed always builds the exact same world. (`src/utils/noise.js`)
 - **Fog & Far Clipping** — Hiding distant objects cleanly so the graphics card does less work and the world looks atmospheric.
 - **Memory Disposal (`.dispose()`)** — Throwing away unused 3D shapes and textures so the browser does not slow down or crash over time. (`src/core/dispose.js`)
+- **Pointer Events & Analog Input** — One browser event system that handles touch, pen, and mouse together, plus pushing a stick halfway to walk slowly instead of snapping to full speed. (`src/ui/touchControls.js`)
 
 ## Next Concepts to Unlock
 

@@ -11,7 +11,8 @@ Provide a clean, fast, beginner-friendly game starter powered by Vite and Three.
 - **Bundler:** Vite (ES modules, fast HMR, production builds to `dist/`).
 - **Rendering:** Three.js WebGL renderer with `ACESFilmicToneMapping`, pixel ratio capped at 2, and one directional shadow light plus hemisphere fill light.
 - **Game Loop (`src/core/loop.js`):** `requestAnimationFrame` driver with fixed-step physics update (`FIXED_DT = 1 / 60`) and clamped frame delta (`MAX_DT = 0.05`).
-- **Input (`src/core/input.js`):** Lightweight keyboard state tracker supporting WASD and Arrow keys plus `KeyF3` toggle handling.
+- **Input (`src/core/input.js`):** Lightweight keyboard + virtual joystick input mixer supporting WASD, Arrow keys, touch dragging, and `F3` toggle handling.
+- **Mobile Controls (`src/ui/touchControls.js`):** Pointer-event virtual analog joystick and tappable `Stats` button with safe-area padding and `touch-action: none`.
 - **Safety (`src/core/errorOverlay.js`):** Global `error` and `unhandledrejection` handlers showing a clean overlay.
 - **Cleanup (`src/core/dispose.js`):** Recursive Three.js geometry/material/texture disposal helper to prevent GPU memory leaks.
 - **Noise (`src/utils/noise.js`):** Seeded Mulberry32 PRNG, 2D value noise, and multi-octave fBm helper ready for procedural maps.

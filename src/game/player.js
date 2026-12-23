@@ -27,11 +27,11 @@ export function createPlayer(scene) {
     const { x, z } = input.getMoveAxes()
     moveDir.set(x, 0, z)
     if (moveDir.lengthSq() > 0) {
-      moveDir.normalize()
+      if (moveDir.lengthSq() > 1) moveDir.normalize()
       mesh.position.x += moveDir.x * SPEED * dt
       mesh.position.z += moveDir.z * SPEED * dt
       mesh.rotation.y = Math.atan2(moveDir.x, moveDir.z)
-      bobTime += dt * 10
+      bobTime += dt * 10 * moveDir.length()
     }
 
     mesh.position.x = THREE.MathUtils.clamp(mesh.position.x, -ARENA_LIMIT, ARENA_LIMIT)
