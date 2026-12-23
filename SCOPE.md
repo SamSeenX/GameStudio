@@ -21,7 +21,7 @@ Defines what belongs in this project right now, what comes next, and what stays 
 ## Backlog (Ideas to Pick From Next)
 
 - Chunk-based procedural terrain demo using `src/utils/noise.js`
-- Web Audio API sound effects module (jump, pickup, win)
+- Web Audio API sound effects module (jump, pickup, win) and guarded haptics helper (`navigator.vibrate`)
 - Pause / Start / Game Over screen template
 - Object pooling example for particles or projectiles
 - Optional pure Canvas 2D starter branch or preset
