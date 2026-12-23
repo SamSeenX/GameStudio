@@ -1,0 +1,93 @@
+/* Cozy Playful Pastel Tokens (peach | mint | lavender) */
+:root {
+  --font-display: 'Fredoka', ui-rounded, 'SF Pro Rounded', 'Segoe UI', system-ui, sans-serif;
+  --font-sans: 'Nunito', ui-rounded, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+
+  /* 1. Cozy Peach Cream (Default) */
+  --color-bg: #fff8f0;
+  --color-surface: #fffdf9;
+  --color-surface-alt: #ffeedf;
+  --color-header-bg: rgba(255, 248, 240, 0.88);
+  --color-float-bg: rgba(255, 253, 249, 0.94);
+  --color-ink: #3b2e3f;
+  --color-muted: #6f5e73;
+  --color-accent: #e86387;
+  --color-accent-hover: #d44d73;
+  --color-accent-ink: #ffffff;
+  --color-accent-soft: #ffe0e9;
+  --color-accent-soft-ink: #9e2a4b;
+  --color-accent-2: #ffb36b;
+  --color-accent-2-soft: #fff0c2;
+  --color-accent-2-ink: #7d4f0a;
+  --color-mint: #c6f3df;
+  --color-mint-ink: #1f5c43;
+  --color-lavender: #e8dfff;
+  --color-lavender-ink: #4b3882;
+  --color-border: rgba(59, 46, 63, 0.1);
+  --color-danger: #c43b57;
+  --card-border: 2px solid rgba(59, 46, 63, 0.08);
+  --card-shadow: 0 8px 20px rgba(232, 99, 135, 0.08), 0 3px 0 rgba(59, 46, 63, 0.06);
+  --radius-card: 24px;
+  --radius-chip: 999px;
+  --ease-press: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --header-height: 68px;
+  --max-width: 1080px;
+  --touch-min: 44px;
+  --transition-fast: 180ms var(--ease-press);
+
+  --badge-bg: var(--color-accent-2-soft);
+  --badge-ink: var(--color-accent-2-ink);
+  --bg-primary: var(--color-bg);
+  --bg-secondary: var(--color-surface-alt);
+  --bg-surface: var(--color-surface);
+  --text-primary: var(--color-ink);
+  --text-secondary: var(--color-muted);
+  --text-muted: var(--color-muted);
+  --border-color: var(--color-border);
+  --accent: var(--color-accent);
+  --accent-hover: var(--color-accent-hover);
+  --accent-light: var(--color-accent-soft);
+  --accent-secondary: var(--color-accent-2-ink);
+  --secondary: var(--color-accent-2-ink);
+  --radius-sm: 14px;
+  --radius-md: var(--radius-card);
+  --radius-lg: 28px;
+}
+
+/* 2. Mint Matcha */
+:root[data-ui='expressive'] {
+  --color-bg: #f1fbf6;
+  --color-surface: #fcfffd;
+  --color-surface-alt: #dcf5ea;
+  --color-header-bg: rgba(241, 251, 246, 0.88);
+  --color-ink: #274137;
+  --color-muted: #527366;
+  --color-accent: #2ea87f;
+  --color-accent-hover: #248c69;
+  --color-accent-soft: #cef3e5;
+  --color-accent-soft-ink: #1b654c;
+  --color-accent-2: #ffbe76;
+  --color-accent-2-soft: #fff2cc;
+  --color-accent-2-ink: #7d520c;
+  --card-shadow: 0 8px 20px rgba(46, 168, 127, 0.09), 0 3px 0 rgba(39, 65, 55, 0.06);
+}
+
+/* 3. Lavender Cloud */
+:root[data-ui='graphite'] {
+  --color-bg: #f5f1ff;
+  --color-surface: #fdfcff;
+  --color-surface-alt: #e8e0ff;
+  --color-header-bg: rgba(245, 241, 255, 0.88);
+  --color-ink: #352b4f;
+  --color-muted: #665b85;
+  --color-accent: #7f63d8;
+  --color-accent-hover: #6a4ec4;
+  --color-accent-soft: #e6ddff;
+  --color-accent-soft-ink: #473294;
+  --color-accent-2: #ff9bb3;
+  --color-accent-2-soft: #ffe3eb;
+  --color-accent-2-ink: #8f2d4b;
+  --card-shadow: 0 8px 20px rgba(127, 99, 216, 0.1), 0 3px 0 rgba(53, 43, 79, 0.06);
+}

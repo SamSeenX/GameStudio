@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameStudio by SamSeen — Build Cozy, Fast Games</title>
+  <meta name="description" content="A friendly, 60 FPS game-making template powered by Vite, Three.js, and pure HTML5 Canvas. Built for beginners and curious young creators.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+    <!-- Search Engine Directives -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+
+  <!-- Canonical & OpenGraph -->
+  <meta property="og:site_name" content="GameStudio by SamSeen">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GameStudio by SamSeen — Build Cozy, Fast Games">
+  <meta property="og:description" content="A friendly, 60 FPS game-making template powered by Vite, Three.js, and pure HTML5 Canvas. Built for beginners and curious young creators.">
+  <meta property="og:url" content="https://samseenx.github.io/GameStudio/">
+  <meta property="og:image" content="https://samseenx.github.io/GameStudio/og-thumbnail.png">
+  <meta property="og:image:width" content="256">
+  <meta property="og:image:height" content="256">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="GameStudio by SamSeen Emblem">
+
+  <!-- Twitter Compact Card (Side-by-Side Thumbnail) -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="GameStudio by SamSeen — Build Cozy, Fast Games">
+  <meta name="twitter:description" content="A friendly, 60 FPS game-making template powered by Vite, Three.js, and pure HTML5 Canvas. Built for beginners and curious young creators.">
+  <meta name="twitter:image" content="https://samseenx.github.io/GameStudio/og-thumbnail.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script>(function(){var b={paper:'#fff8f0',expressive:'#f1fbf6',graphite:'#f5f1ff'},t='paper';try{var s=localStorage.getItem('app-theme');if(s&&b[s])t=s;}catch(e){}var r=document.documentElement;r.dataset.ui=t;r.style.backgroundColor=b[t];r.style.colorScheme='light';})();</script>
+  <script>(function(){var b={paper:'#f4f3ef',expressive:'#eef4f2',graphite:'#111518'},c={paper:'light',expressive:'light',graphite:'dark'},t='paper';try{var s=localStorage.getItem('app-theme');if(s&&b[s])t=s;else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='graphite';}catch(e){}var r=document.documentElement;r.dataset.ui=t;r.style.backgroundColor=b[t];r.style.colorScheme=c[t];})();</script>
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+  <div class="header-container">
+    <a href="/" class="brand-logo" aria-label="GameStudio by SamSeen Home">
+      <span aria-hidden="true" style="font-size: 20px;">🎮</span>
+      <span class="logo-text">GameStudio</span>
+    </a>
+    <nav id="site-nav" class="site-nav" aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li><a href="/" class="nav-link active" aria-current="page">Home</a></li>
+        <li><a href="/about.html" class="nav-link">About</a></li>
+        <li><a href="/changelog.html" class="nav-link">Changelog</a></li>
+        <li><a href="https://github.com/SamSeenX/GameStudio" class="nav-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="theme-switcher-pill" role="group" aria-label="Pastel Theme Switcher">
+        <button type="button" class="theme-swatch-btn" data-theme="paper" title="Peach Cream" aria-label="Switch to Peach Cream theme" aria-pressed="true" style="--swatch-bg: #ffd6ba; --swatch-accent: #e86387;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="expressive" title="Mint Matcha" aria-label="Switch to Mint Matcha theme" aria-pressed="false" style="--swatch-bg: #c6f3df; --swatch-accent: #2ea87f;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="graphite" title="Lavender Cloud" aria-label="Switch to Lavender Cloud theme" aria-pressed="false" style="--swatch-bg: #e8dfff; --swatch-accent: #7f63d8;"></button>
+      </div>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <main class="container">
+    <section class="cozy-hero">
+      <div class="cozy-sticker">✨ Cozy game starter · Vite + Three.js</div>
+      <h1>Make your first real game, one fun step at a time</h1>
+      <p>GameStudio by SamSeen gives beginners and young creators a playful, speedy starter kit with mobile controls, friendly AI rules, and tiny lessons built right in.</p>
+      <div class="cozy-actions">
+        <a href="https://github.com/SamSeenX/GameStudio" class="cozy-btn cozy-btn--primary" target="_blank" rel="noopener noreferrer">
+          <span>Use this template</span>
+        </a>
+        <a href="#how-it-works" class="cozy-btn cozy-btn--mint">
+          <span>See how it works</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="cozy-pills" aria-label="Starter highlights">
+      <div class="cozy-pill-card">
+        <strong>60 FPS</strong>
+        <span>Smooth target speed</span>
+      </div>
+      <div class="cozy-pill-card">
+        <strong>3D + 2D</strong>
+        <span>Three.js or Canvas</span>
+      </div>
+      <div class="cozy-pill-card">
+        <strong>Mobile</strong>
+        <span>Touch stick included</span>
+      </div>
+      <div class="cozy-pill-card">
+        <strong>&lt; 200</strong>
+        <span>Lines per code file</span>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-heading">
+      <h2 id="features-heading" class="cozy-section-title">What comes inside the box?</h2>
+      <p class="cozy-section-sub">Everything is organized neatly so making games feels like building with toy blocks.</p>
+
+      <div class="cozy-grid">
+        <article class="cozy-card cozy-card--peach">
+          <div class="cozy-card__emoji" aria-hidden="true">🕹️</div>
+          <h3>Mobile Controls Ready</h3>
+          <p>A soft analog joystick and tappable Stats button work right on phones, tablets, and desktop browsers.</p>
+        </article>
+        <article class="cozy-card cozy-card--butter">
+          <div class="cozy-card__emoji" aria-hidden="true">⚡</div>
+          <h3>Built for 60 FPS</h3>
+          <p>Smart culling, instancing, memory cleanup, and a live stats counter help every game stay silky smooth.</p>
+        </article>
+        <article class="cozy-card cozy-card--mint">
+          <div class="cozy-card__emoji" aria-hidden="true">🗺️</div>
+          <h3>Seeded Worlds &amp; Maps</h3>
+          <p>Create islands, hills, and forests from a single seed word using our built-in multi-noise guide.</p>
+        </article>
+        <article class="cozy-card cozy-card--lavender">
+          <div class="cozy-card__emoji" aria-hidden="true">🎨</div>
+          <h3>Free Cozy Art (ZenIMG)</h3>
+          <p>Your AI helper defaults to ZenIMG for icons, sprites, and stickers without burning paid image credits.</p>
+        </article>
+        <article class="cozy-card cozy-card--berry">
+          <div class="cozy-card__emoji" aria-hidden="true">💾</div>
+          <h3>Safe Local Checkpoints</h3>
+          <p>Just say "save" to test, commit, merge, and tag your progress locally. Try bold ideas without fear.</p>
+        </article>
+        <article class="cozy-card cozy-card--sky">
+          <div class="cozy-card__emoji" aria-hidden="true">🌱</div>
+          <h3>Learn as You Play</h3>
+          <p>Every milestone unlocks one bite-sized game dev concept in plain English inside LEARN.md.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="how-it-works" aria-labelledby="steps-heading">
+      <h2 id="steps-heading" class="cozy-section-title">Start in three tiny steps</h2>
+      <p class="cozy-section-sub">No confusing setup needed. Just talk in plain English.</p>
+
+      <div class="play-steps">
+        <div class="play-step">
+          <div class="play-step__num">1</div>
+          <h3>Copy the template</h3>
+          <p>Click "Use this template" on GitHub, then run <code>npm install</code> once in your new folder.</p>
+        </div>
+        <div class="play-step">
+          <div class="play-step__num">2</div>
+          <h3>Say "run the game"</h3>
+          <p>Your AI helper starts Vite in the background and hands you a clickable local link to play right away.</p>
+        </div>
+        <div class="play-step">
+          <div class="play-step__num">3</div>
+          <h3>Build &amp; say "save"</h3>
+          <p>Dream up worlds, tweak speeds, and ask for a landing page with Vanilla SSG whenever you want to share.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span aria-hidden="true">🎮</span>
+        <span>GameStudio by SamSeen</span>
+      </div>
+      <p class="footer-tagline">A cozy starter kit for making fast, fun games.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer Navigation">
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/changelog.html">Changelog</a>
+      <a href="https://ssg.samseen.dev" target="_blank" rel="noopener noreferrer">VanillaSSG ↗</a>
+      <a href="https://github.com/SamSeenX/GameStudio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-credit">
+      <span>&copy; 2026 GameStudio by SamSeen. Made with care for young builders.</span>
+    </p>
+    <div class="footer-legal">
+      <a href="https://github.com/SamSeenX/ZenIMG" target="_blank" rel="noopener noreferrer">ZenIMG ↗</a>
+      <a href="https://github.com/SamSeenX/GameStudio/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License ↗</a>
+    </div>
+  </div>
+</footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
