@@ -9,6 +9,7 @@ These rules apply to every project built from this template.
 - **2D Option:** Switch to pure **HTML5 Canvas** (2D context) only when the user asks for a 2D game.
 - **No Unnecessary Bloat:** Do not add heavy frameworks (React, physics engines, big UI kits) unless the game genuinely needs them and the user agrees.
 - **Vanilla ES Modules:** Keep code cleanly organized in `src/core/`, `src/game/`, `src/systems/`, `src/ui/`, `src/utils/`, and `src/styles/`.
+- **Mobile-Ready Controls:** Always keep on-screen touch controls (`src/ui/touchControls.js`) working alongside keyboard input, with `touch-action: none` and safe-area insets so games play cleanly on phones.
 
 ## 2. Modular Architecture & 200-Line Rule
 

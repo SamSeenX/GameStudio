@@ -9,7 +9,7 @@ export function createHUD(title = 'GameStudio by SamSeen') {
   el.innerHTML =
     `<div class="hud__title">${sanitizeHTML(title)}</div>` +
     `<div class="hud__subtitle">Starter 3D sandbox running on Vite + Three.js</div>` +
-    `<div class="hud__keys"><strong>Move:</strong> WASD / Arrows &nbsp;|&nbsp; <strong>Stats:</strong> F3</div>`
+    `<div class="hud__keys"><strong>Move:</strong> Stick / WASD &nbsp;|&nbsp; <strong>Stats:</strong> F3 or Btn</div>`
   document.body.appendChild(el)
   return el
 }

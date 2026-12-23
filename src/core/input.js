@@ -4,6 +4,8 @@
 export function createInput() {
   const keys = new Set()
   const keyDownHandlers = new Map()
+  let virtualX = 0
+  let virtualZ = 0
 
   function onKeyDown(event) {
     const code = event.code
@@ -33,13 +35,19 @@ export function createInput() {
     isPressed(code) {
       return keys.has(code)
     },
+    setVirtualAxes(x, z) {
+      virtualX = Math.max(-1, Math.min(1, x))
+      virtualZ = Math.max(-1, Math.min(1, z))
+    },
     getMoveAxes() {
-      const x =
+      const keyX =
         (keys.has('KeyD') || keys.has('ArrowRight') ? 1 : 0) -
         (keys.has('KeyA') || keys.has('ArrowLeft') ? 1 : 0)
-      const z =
+      const keyZ =
         (keys.has('KeyS') || keys.has('ArrowDown') ? 1 : 0) -
         (keys.has('KeyW') || keys.has('ArrowUp') ? 1 : 0)
+      const x = keyX !== 0 ? keyX : virtualX
+      const z = keyZ !== 0 ? keyZ : virtualZ
       return { x, z }
     },
     onPress(code, handler) {

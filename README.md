@@ -18,6 +18,7 @@ A beginner-friendly, performance-first game-making template built for Vite, Thre
 ## What You Get Out of the Box
 
 - **3D Default Engine:** Vite + Three.js starter scene with a controllable player, fixed-timestep loop, and lighting.
+- **Mobile On-Screen Controls:** Virtual analog joystick and tappable `Stats` button built in with Pointer Events and safe-area padding.
 - **2D Option:** Ask your agent for a 2D game and it switches to pure HTML5 Canvas.
 - **Built-in FPS Monitor:** Press `F3` in-game to see FPS, frame time, draw calls, and active triangles.
 - **Error Overlay:** Friendly on-screen error message instead of a silent black screen when code breaks.
