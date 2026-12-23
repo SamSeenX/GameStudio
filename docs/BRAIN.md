@@ -33,4 +33,4 @@ Provide a clean, fast, beginner-friendly game starter powered by Vite and Three.
 
 ## Change Log Pointer
 
-See `CHANGELOG.md` for chronological history and `LEARN.md` for concepts introduced.
+See `docs/CHANGELOG.md` for chronological history and `docs/LEARN.md` for concepts introduced.

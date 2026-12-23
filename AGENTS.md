@@ -1,6 +1,6 @@
 # AGENTS.md — GameStudio by SamSeen
 
-Read this file and `RULES.md` before writing code or planning features.
+Read this file and `docs/RULES.md` before writing code or planning features.
 
 ## Core Mission
 
@@ -8,14 +8,20 @@ Help anyone (including complete beginners) build fast, fun, clean games using **
 
 ## Mandatory Start-of-Task Reading
 
-1. `RULES.md` — Hard engineering, performance, Git, art, and teaching rules
-2. `BRAIN.md` — Current architecture and technical decisions
-3. `SCOPE.md` — Active features, backlog, and out-of-scope boundaries
-4. `CHANGELOG.md` — What has already been built
+1. `docs/RULES.md` — Hard engineering, performance, folder hygiene, Git, art, and teaching rules
+2. `docs/BRAIN.md` — Current architecture and technical decisions
+3. `docs/SCOPE.md` — Active features, backlog, and out-of-scope boundaries
+4. `docs/CHANGELOG.md` — What has already been built
 
 Also consult these guides when relevant:
-- `GUIDES/PROCEDURAL_MAPS.md` — Seeded PRNG, noise, multi-noise (fBm), biomes, chunk loading/unloading
-- `GUIDES/PRO_TECHNIQUES.md` — Culling, instancing, object pooling, juice, coyote time, haptics, Web Audio API SFX, state machines
+- `docs/guides/PROCEDURAL_MAPS.md` — Seeded PRNG, noise, multi-noise (fBm), biomes, chunk loading/unloading
+- `docs/guides/PRO_TECHNIQUES.md` — Culling, instancing, object pooling, juice, coyote time, haptics, Web Audio API SFX, state machines
+
+## Folder Hygiene Rule
+
+Keep root minimal. Never drop stray notes, test files, loose assets, or scripts into root:
+- Root holds only: `README.md`, `LICENSE`, `.gitignore`, `index.html`, `package.json`, `package-lock.json`, `vite.config.js`, `AGENTS.md`, `GEMINI.md`, `CLAUDE.md`.
+- Put docs in `docs/`, guides in `docs/guides/`, scripts in `scripts/`, static assets in `public/assets/`, landing site in `landing/`, and game code in `src/`.
 
 ## Response Style (Always)
 
@@ -26,13 +32,13 @@ Also consult these guides when relevant:
 
 ## Standard Plain-English Commands
 
-- **"run the game"**: Check if a Vite dev server is already running for this project. If not, start `npm run dev` in the background and reply with the clickable local URL (such as `http://localhost:5173`).
+- **"run the game" / "start game"**: Check if a server is already running for this project. If not, start `npm run dev` (or preview if the user asks for the landing page) in the background. Immediately try to open the local URL in the default browser (`open <url>` on macOS, `start <url>` on Windows, `xdg-open <url>` on Linux). Always print the clickable URL in your reply as a fallback if auto-open fails.
 - **"stop the game"**: Stop the running background dev server cleanly.
-- **"save"**: Verify the 200-line rule and run `npm run build`. Commit on the active `feature/<name>` branch, merge into `main`, tag milestones (`v0.x.x`), and delete the feature branch. Push only if a GitHub remote is configured and requested.
+- **"save"**: Verify folder hygiene, the 200-line rule, and `npm run build`. Commit on the active `feature/<name>` branch, merge into `main`, tag milestones (`v0.x.x`), and delete the feature branch. Push only if a GitHub remote is configured and requested.
 - **"undo" / "go back"**: List recent local commits/tags in plain English and ask before reverting or resetting.
-- **"build it"**: Run `npm run build` and report success/errors and bundle size.
+- **"build it"**: Run `npm run build` (or `npm run build:web` for `/` + `/play/`) and report success/errors and bundle size.
 - **"check speed"**: Audit FPS, draw calls, culling, disposal, and file sizes (under 200 lines). Report the biggest bottleneck first.
 - **"make art"**: Use [ZenIMG](https://github.com/SamSeenX/ZenIMG) for icons, UI graphics, logos, 2D sprites, and textures. Never use Nano Banana or paid image generation AI unless the user explicitly demands it.
 - **"make a website" / "landing page"**: Use [Vanilla SSG by SamSeen](https://ssg.samseen.dev) (`https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen`) inside `landing/`. By default, keep the cozy landing page at `/` with a big **Play Now** button pointing to `/play/`, built together via `npm run build:web` unless the user asks to change it.
 - **"fix it"**: Read the error, explain the root cause in one line, fix it cleanly, and verify with `npm run build`.
-- **"teach me"**: Summarize the game dev concepts used in recent work and append one short entry to `LEARN.md`.
+- **"teach me"**: Summarize the game dev concepts used in recent work and append one short entry to `docs/LEARN.md`.
