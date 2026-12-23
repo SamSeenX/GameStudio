@@ -2,6 +2,13 @@
 
 Chronological record of milestones and changes.
 
+## [0.5.0] — Tactile Haptics & Web Audio SFX Instructions
+
+### Added
+- Tactile haptic feedback guidelines (`navigator.vibrate`, cooldown throttling, iOS Safari visual fallback) in `GUIDES/PRO_TECHNIQUES.md`
+- Web Audio API sound effect synthesis guidelines (first-gesture unlock, single shared `AudioContext`, anti-click gain ramps, mute toggle) in `GUIDES/PRO_TECHNIQUES.md`
+- Updated `RULES.md`, `AGENTS.md`, `SCOPE.md`, and `LEARN.md` to enforce and teach haptics and procedural SFX
+
 ## [0.4.0] — Default `/` Landing + `/play/` Game Route
 
 ### Added

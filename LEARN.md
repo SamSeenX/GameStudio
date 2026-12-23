@@ -21,3 +21,5 @@ Your personal log of real game development terms learned while building with Gam
 - **InstancedMesh** — Draw hundreds of trees or coins in one single draw call.
 - **Object Pooling** — Reuse bullets and particles instead of creating and deleting them constantly.
 - **Game Juice (Hitstop & Screen Shake)** — Tiny visual pauses and shakes that make hits feel awesome.
+- **Haptic Feedback (`navigator.vibrate`)** — Short, guarded phone vibrations paired with visual pops for taps, jumps, and hits.
+- **Web Audio API SFX** — Building crisp jumps, chimes, and thuds with math waves in code instead of heavy MP3 downloads.

@@ -21,6 +21,30 @@ Even when a player or beginner never asks for these by name, AI agents should ap
 - **Easing & Lerp:** Smoothly glide cameras, UI bars, and doors toward their targets instead of snapping abruptly.
 - **Telegraphing:** Flash an enemy or play a short wind-up cue before an attack so players can react skillfully.
 
+## Tactile Haptic Feedback (Mobile Feel)
+
+Tiny vibrations make buttons, jumps, pickups, and hits feel physical on phones.
+
+- **Use `navigator.vibrate()` safely:** Always guard with `if ('vibrate' in navigator)` so desktop browsers and iOS Safari (which ignores Vibration API) fail silently with zero errors.
+- **Short crisp pulses:** Keep normal taps tiny (`10` to `20 ms`), pickups bright (`[15, 30, 15]`), and heavy hits firm (`40` to `60 ms`). Never buzz continuously during movement.
+- **Throttle triggers:** Enforce a small cooldown (for example `>= 50 ms`) so rapid collisions do not turn the phone into a buzzer.
+- **Respect player comfort:** Add a toggle or honor mute/haptics preference when building a settings menu.
+- **Pair with visuals:** Because iOS Safari does not vibrate on web pages, always combine haptics with visual juice (tiny scale pop, color flash, or hitstop) so every phone feels responsive.
+
+## Web Audio API Sound Effects (Zero Asset Bloat)
+
+Instead of loading dozens of heavy MP3 files, synthesize playful sound effects right in the browser using the **Web Audio API**.
+
+- **Unlock on first gesture:** Browsers block audio until the player taps, clicks, or presses a key. Lazily create and call `audioCtx.resume()` inside the first pointer or keyboard event.
+- **Keep one shared `AudioContext`:** Reuse a single context for the whole game so you never hit browser audio context limits.
+- **Use simple building blocks:**
+  - **Jump / Pop:** Short sine or triangle oscillator ramping pitch up quickly over `0.08` to `0.15 s`.
+  - **Coin / Pickup:** Two-note rising chime (for example `523 Hz` then `784 Hz`) with a fast fade-out.
+  - **Hit / Thud:** Low square or sawtooth drop (`180 Hz` down to `45 Hz`) with a short gain envelope.
+  - **Win Jingle:** Three or four bright arpeggio notes spaced `~90 ms` apart.
+- **Prevent clicking pops:** Always ramp gain down to near zero (`exponentialRampToValueAtTime(0.0001, end)`) instead of cutting oscillators off abruptly.
+- **Include a Mute toggle:** Keep a simple `muted` flag so players can turn sound on/off easily on mobile and desktop.
+
 ## Clean Code & Reliability
 
 - **State Machine:** Track clear game states (`MENU`, `PLAYING`, `PAUSED`, `GAME_OVER`) instead of tangled booleans like `isDead && !isMenu && !isPaused`.

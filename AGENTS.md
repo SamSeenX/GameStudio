@@ -15,7 +15,7 @@ Help anyone (including complete beginners) build fast, fun, clean games using **
 
 Also consult these guides when relevant:
 - `GUIDES/PROCEDURAL_MAPS.md` — Seeded PRNG, noise, multi-noise (fBm), biomes, chunk loading/unloading
-- `GUIDES/PRO_TECHNIQUES.md` — Culling, instancing, object pooling, juice, coyote time, state machines
+- `GUIDES/PRO_TECHNIQUES.md` — Culling, instancing, object pooling, juice, coyote time, haptics, Web Audio API SFX, state machines
 
 ## Response Style (Always)
 
