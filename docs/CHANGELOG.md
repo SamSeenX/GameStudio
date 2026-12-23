@@ -2,6 +2,12 @@
 
 Chronological record of milestones and changes.
 
+## [0.8.0] — Dual-Branch Deployment Guide (`save and deploy`)
+
+### Added
+- `docs/guides/DEPLOYMENT.md` — Dual-branch (`main` + `deploy`) Cloudflare Pages setup guide (recommended), plus Netlify and Vercel alternatives
+- Added **"save and deploy"** command workflow to `AGENTS.md`, `docs/RULES.md`, and `README.md`
+
 ## [0.7.0] — Clean Root Layout & Auto-Open Browser Rule
 
 ### Changed

@@ -72,6 +72,7 @@ These rules apply to every project built from this template.
   4. Tag major milestones with annotated tags (for example `git tag -a v0.2.0 -m "Added procedural terrain"`).
   5. Delete the merged feature branch (`git branch -d feature/<short-name>`).
 - **If GitHub Remote Exists:** Push `main` and tags only when the user asks, or use a PR flow if configured.
+- **Dual-Branch Deploy (Cloudflare Pages Recommended):** Keep `main` for daily saves (zero deploy builds) and use a dedicated `deploy` branch for live publishing. On **"save and deploy"**, confirm `main` is clean/tagged and `npm run build:web` passes, then fast-forward `main` into `deploy` and push `origin/deploy`. See `docs/guides/DEPLOYMENT.md`.
 
 ## 8. Web Pages & Default `/` + `/play/` Layout (`ssg.samseen.dev`)
 
