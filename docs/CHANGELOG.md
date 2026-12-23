@@ -2,6 +2,11 @@
 
 Chronological record of milestones and changes.
 
+## [0.10.2] — Live Domain (`gamestudio.samseen.dev`)
+
+### Changed
+- Updated `landing/scripts/site-config.js` to `https://gamestudio.samseen.dev` so canonical URLs, `og:image`, `sitemap.xml`, `robots.txt`, and `feed.xml` point to the live domain
+
 ## [0.10.1] — Shorter One-Click Starter Prompt
 
 ### Changed
