@@ -2,6 +2,12 @@
 
 Chronological record of milestones and changes.
 
+## [0.10.0] — One-Click AI Starter Prompt Button
+
+### Changed
+- Converted the landing hero **"Use this template"** button into a one-click copy button that copies an experienced-game-developer starter prompt referencing `gamestudio.samseen.dev`
+- Added mobile-safe clipboard fallback (`textarea` + `execCommand`) and `"Copied! Paste in AI"` feedback in `landing/src/main.js`
+
 ## [0.9.0] — Cozy Pastel Favicon & OpenGraph Thumbnail
 
 ### Added
