@@ -4,7 +4,7 @@ const MAX_RADIUS = 42
  * Adds a mobile-friendly virtual analog joystick and Stats toggle button.
  * Uses Pointer Events so dragging works identically on touch, pen, and mouse.
  */
-export function createTouchControls({ input, onToggleStats }) {
+export function createTouchControls({ input, onToggleStats, audio, haptics }) {
   const layer = document.createElement('div')
   layer.className = 'touch-layer'
 
@@ -19,15 +19,31 @@ export function createTouchControls({ input, onToggleStats }) {
   const actions = document.createElement('div')
   actions.className = 'touch-actions'
 
+  const soundBtn = document.createElement('button')
+  soundBtn.type = 'button'
+  soundBtn.className = 'touch-btn'
+  soundBtn.textContent = audio && audio.isMuted() ? 'Muted' : 'Sound'
+  soundBtn.setAttribute('aria-label', 'Toggle sound effects')
+  soundBtn.addEventListener('click', () => {
+    if (!audio) return
+    const isMuted = audio.toggleMute()
+    soundBtn.textContent = isMuted ? 'Muted' : 'Sound'
+    if (haptics) haptics.tap()
+    if (!isMuted) audio.playTap()
+  })
+
   const statsBtn = document.createElement('button')
   statsBtn.type = 'button'
   statsBtn.className = 'touch-btn'
   statsBtn.textContent = 'Stats'
   statsBtn.setAttribute('aria-label', 'Toggle performance stats')
   statsBtn.addEventListener('click', () => {
+    if (haptics) haptics.tap()
+    if (audio) audio.playTap()
     if (onToggleStats) onToggleStats()
   })
 
+  if (audio) actions.appendChild(soundBtn)
   actions.appendChild(statsBtn)
   layer.appendChild(pad)
   layer.appendChild(actions)

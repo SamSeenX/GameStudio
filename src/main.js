@@ -9,12 +9,17 @@ import { createPlayer } from './game/player.js'
 import { createHUD } from './ui/hud.js'
 import { createPerfOverlay } from './ui/perfOverlay.js'
 import { createTouchControls } from './ui/touchControls.js'
+import { createHaptics } from './systems/haptics.js'
+import { createAudio } from './systems/audio.js'
 
 installErrorOverlay()
 
 const container = document.getElementById('app')
 const engine = createEngine(container)
 const input = createInput()
+const haptics = createHaptics()
+const audio = createAudio()
+audio.installUnlock()
 const perfOverlay = createPerfOverlay(engine.renderer)
 
 createHUD('GameStudio by SamSeen')
@@ -22,6 +27,8 @@ createWorld(engine.scene)
 const player = createPlayer(engine.scene)
 createTouchControls({
   input,
+  audio,
+  haptics,
   onToggleStats: () => perfOverlay.toggle(),
 })
 

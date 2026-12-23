@@ -44,7 +44,8 @@ A beginner-friendly, performance-first game-making template built for Vite, Thre
 
 - `src/core/` — Engine loop, renderer, input, disposal helper, and error overlay
 - `src/game/` — Player and world code
-- `src/ui/` — HUD and `F3` performance overlay
+- `src/systems/` — Guarded haptics helper and Web Audio API sound effects synthesizer
+- `src/ui/` — HUD, mobile controls (`Sound` / `Stats`), and `F3` performance overlay
 - `src/utils/` — HTML sanitizer and seeded noise / multi-noise helpers
 - `GUIDES/` — Procedural maps and pro game techniques written in plain English
 - `BRAIN.md`, `SCOPE.md`, `CHANGELOG.md`, `RULES.md`, `LEARN.md` — Project memory, plan, history, rules, and learning log

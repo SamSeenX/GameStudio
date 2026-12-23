@@ -8,7 +8,8 @@ Defines what belongs in this project right now, what comes next, and what stays 
 - Three.js 3D starter scene (ground, sky/fog, player cube, goal ring/beacon, lighting)
 - Fixed-timestep game loop with clamped delta time
 - Keyboard input handler (WASD / Arrow keys + `F3` stats toggle)
-- Mobile on-screen controls (virtual analog joystick + tappable `Stats` button)
+- Mobile on-screen controls (virtual analog joystick + tappable `Stats` and `Sound` buttons)
+- Guarded haptics helper (`src/systems/haptics.js`) and Web Audio API SFX synthesizer (`src/systems/audio.js`)
 - Cozy pastel landing page in `landing/` powered by [Vanilla SSG by SamSeen](https://ssg.samseen.dev) with a big **Play Now -> `/play/`** hero button
 - Combined web publishing build (`npm run build:web`) placing landing at `/` and game at `/play/`
 - On-screen FPS, frame time, draw call, and triangle counter (`F3`)

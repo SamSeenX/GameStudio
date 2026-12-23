@@ -2,6 +2,13 @@
 
 Chronological record of milestones and changes.
 
+## [0.6.0] — Starter Haptics & Web Audio SFX Helpers
+
+### Added
+- `src/systems/haptics.js` — Feature-detected, cooldown-throttled `navigator.vibrate()` helper with `tap`, `jump`, `pickup`, `hit`, and `win` presets
+- `src/systems/audio.js` — Zero-asset Web Audio API synthesizer with first-gesture unlock, anti-click gain ramps, mute toggle, and `playTap`, `playJump`, `playPickup`, `playHit`, and `playWin` presets
+- Added tappable `Sound` / `Muted` toggle button and tactile button feedback in `src/ui/touchControls.js`
+
 ## [0.5.0] — Tactile Haptics & Web Audio SFX Instructions
 
 ### Added
