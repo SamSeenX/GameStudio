@@ -1,0 +1,31 @@
+# SCOPE.md — GameStudio by SamSeen
+
+Defines what belongs in this project right now, what comes next, and what stays out of scope.
+
+## In Scope (Starter Template v0.1.0)
+
+- Vite dev server and production build setup
+- Three.js 3D starter scene (ground, sky/fog, player cube, goal ring/beacon, lighting)
+- Fixed-timestep game loop with clamped delta time
+- Keyboard input handler (WASD / Arrow keys + `F3` stats toggle)
+- On-screen FPS, frame time, draw call, and triangle counter (`F3`)
+- Global error overlay and HTML sanitizer helper
+- Recursive Three.js `.dispose()` helper
+- Seeded PRNG + 2D multi-noise (fBm) utility
+- Core docs (`README.md`, `AGENTS.md`, `GEMINI.md`, `CLAUDE.md`, `RULES.md`, `BRAIN.md`, `SCOPE.md`, `CHANGELOG.md`, `LEARN.md`)
+- Practical guides (`GUIDES/PROCEDURAL_MAPS.md`, `GUIDES/PRO_TECHNIQUES.md`)
+
+## Backlog (Ideas to Pick From Next)
+
+- Chunk-based procedural terrain demo using `src/utils/noise.js`
+- Web Audio API sound effects module (jump, pickup, win)
+- Pause / Start / Game Over screen template
+- Object pooling example for particles or projectiles
+- Optional pure Canvas 2D starter branch or preset
+- Companion ZenIMG asset generation script for icons and textures
+
+## Out of Scope (Keep It Lean)
+
+- Paid AI image generation by default (use ZenIMG instead)
+- Heavy frameworks or physics engines unless a specific game needs them
+- Cloud backend, accounts, or multiplayer servers in the base template

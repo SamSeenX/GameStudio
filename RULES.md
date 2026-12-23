@@ -1,0 +1,67 @@
+# RULES.md — GameStudio by SamSeen
+
+These rules apply to every project built from this template.
+
+## 1. Tech Stack Rules
+
+- **Bundler:** Always use **Vite** for dev server, packing, and distribution (`npm run dev`, `npm run build`).
+- **3D Default:** Build games with **Three.js** by default.
+- **2D Option:** Switch to pure **HTML5 Canvas** (2D context) only when the user asks for a 2D game.
+- **No Unnecessary Bloat:** Do not add heavy frameworks (React, physics engines, big UI kits) unless the game genuinely needs them and the user agrees.
+- **Vanilla ES Modules:** Keep code cleanly organized in `src/core/`, `src/game/`, `src/systems/`, `src/ui/`, `src/utils/`, and `src/styles/`.
+
+## 2. Modular Architecture & 200-Line Rule
+
+- **Hard Target:** Every code file (`.js`, `.ts`, `.css`, `.html`) must stay **under 200 lines**.
+- **Proactive Split:** When a file reaches ~180 lines, split it into smaller single-responsibility modules before adding more code.
+- **Docs Exemption:** Markdown workflow docs (`BRAIN.md`, `SCOPE.md`, `CHANGELOG.md`, `RULES.md`, `LEARN.md`, `README.md`, `GUIDES/*.md`) are exempt from the 200-line limit.
+- **No Debug Clutter:** Remove temporary `console.log` lines before saving.
+
+## 3. Performance & 60 FPS Standard
+
+- **Target:** Aim for a smooth **60 FPS** at all times on typical laptops and modern browsers.
+- **Measure First:** Use the built-in `F3` overlay (FPS, frame ms, draw calls, triangles) before guessing at optimizations.
+- **Mandatory Techniques (Apply Proactively):**
+  - **Fixed Timestep + Clamped Delta Time:** Cap `dt` (for example `<= 0.05s`) so switching tabs never explodes physics.
+  - **Pixel Ratio Cap:** Clamp `renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))`.
+  - **Culling & Unloading:** Use camera frustum culling, distance fog/hiding, and chunk streaming/unloading for large or endless worlds.
+  - **Dispose Everything Removed:** Always call `.dispose()` on Three.js geometries, materials, and textures via `src/core/dispose.js`.
+  - **Batching & Pooling:** Use `InstancedMesh` for repeated props (trees, rocks, coins) and object pools for projectiles or particles.
+  - **Light & Shadow Discipline:** Keep real-time shadow lights to a minimum (usually 1 directional light). Prefer baked/hemisphere ambient light.
+- **Educate on Limits:** If a request will cause lag or is impossible in a browser (for example millions of unique high-poly meshes or real-time path tracing), pause, explain the trade-off in plain English, and propose a fast industry alternative.
+
+## 4. Graphics, Icons & Art (ZenIMG First)
+
+- **Default Tool:** Always use **[ZenIMG](https://github.com/SamSeenX/ZenIMG)** to generate 2D game graphics, icons, logos, HUD art, splash/OG images, sprites, and simple PNG textures.
+- **No Paid Image AI by Default:** Do NOT call Nano Banana or other high-cost AI image generators unless the user explicitly demands it.
+- **3D Meshes:** For Three.js 3D shapes, start with procedural low-poly geometry and primitives (fast, tiny bundle, easy to tweak). Bring in external `.glb` models only when requested.
+
+## 5. Procedural Maps & Pro Techniques
+
+- When a game needs maps, terrain, dungeons, or endless worlds, follow `GUIDES/PROCEDURAL_MAPS.md` (seeded PRNG + multi-noise / fBm octaves + chunk unloading).
+- Even if the user does not know the words for pro techniques (coyote time, input buffering, hitstop, screen shake, state machines), apply them when they make the game feel better and briefly tell the user what you added. See `GUIDES/PRO_TECHNIQUES.md`.
+
+## 6. Security & Error Resilience
+
+- **Sanitize Dynamic HTML:** Run any dynamic or user-provided text through `src/utils/sanitize.js` before inserting into `.innerHTML`.
+- **Global Error Overlay:** Keep `src/core/errorOverlay.js` installed so runtime errors show a helpful message instead of a blank screen.
+- **No Secrets:** Never hardcode API keys or tokens in client-side code.
+
+## 7. Git Workflow (Local-First)
+
+- **Local by Default:** Unless the user links a GitHub remote, manage version control entirely with local Git.
+- **Feature Branches:** Never build directly on `main`. Always branch off to `feature/<short-name>`.
+- **Save Flow (Merge & Clean Up):**
+  1. Check file lengths (under 200 lines) and run `npm run build`.
+  2. Commit changes on `feature/<short-name>`.
+  3. Switch to `main` and merge `feature/<short-name>` (`git merge --no-ff`).
+  4. Tag major milestones with annotated tags (for example `git tag -a v0.2.0 -m "Added procedural terrain"`).
+  5. Delete the merged feature branch (`git branch -d feature/<short-name>`).
+- **If GitHub Remote Exists:** Push `main` and tags only when the user asks, or use a PR flow if configured.
+
+## 8. Progressive Education & Communication
+
+- **TLDR First:** Every reply starts with 2 to 3 concise bullets before details.
+- **Playable First:** Build the smallest playable version first (move, goal, restart) before polishing menus or particles.
+- **Teach as You Go:** Introduce 1 new game dev term per milestone and log it in `LEARN.md`.
+- **No Jargon Walls:** Keep explanations short, friendly, and backed by everyday analogies.
