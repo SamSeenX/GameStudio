@@ -50,13 +50,10 @@ function initCopyButtons() {
 const STARTER_PROMPT = [
   'As a professional, experienced game developer, use the GameStudio by SamSeen template',
   '(https://gamestudio.samseen.dev / https://github.com/SamSeenX/GameStudio) to start a new game.',
-  'Follow AGENTS.md and docs/RULES.md: keep every code file under 200 lines, target 60 FPS',
-  'with culling and disposal, include mobile touch controls, haptics, and Web Audio SFX,',
-  'and use ZenIMG for 2D art plus Vanilla SSG for the landing page at / with the game at /play/.',
-  'Before writing game features, ask me:',
-  '1. What my game is about',
-  '2. The vibe or art style I am going for',
-  '3. Whether I want 3D (Three.js, default) or 2D (HTML5 Canvas)'
+  'Follow the template rules and guides, then before writing game features, ask me:',
+  '1. What my game is about,',
+  '2. The vibe or art style I am going for, and',
+  '3. Whether I want 3D (Three.js, default) or 2D (HTML5 Canvas).'
 ].join(' ');
 
 async function copyText(text) {
