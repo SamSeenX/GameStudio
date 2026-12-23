@@ -13,49 +13,48 @@ A beginner-friendly, performance-first game-making template built for Vite, Thre
    ```bash
    npm run dev
    ```
-4. Open the local link printed in your terminal (usually `http://localhost:5173`).
+4. Your browser opens automatically (if not, click the local link printed in your terminal).
 
 ## What You Get Out of the Box
 
 - **3D Default Engine:** Vite + Three.js starter scene with a controllable player, fixed-timestep loop, and lighting.
-- **Mobile On-Screen Controls:** Virtual analog joystick and tappable `Stats` button built in with Pointer Events and safe-area padding.
+- **Mobile On-Screen Controls:** Virtual analog joystick plus tappable `Sound` and `Stats` buttons with safe-area padding.
+- **Haptics & Web Audio SFX:** Guarded `navigator.vibrate()` helper and zero-asset Web Audio API synthesizer (`src/systems/`).
 - **2D Option:** Ask your agent for a 2D game and it switches to pure HTML5 Canvas.
-- **Built-in FPS Monitor:** Press `F3` in-game to see FPS, frame time, draw calls, and active triangles.
+- **Built-in FPS Monitor:** Press `F3` (or tap `Stats`) for FPS, frame time, draw calls, and active triangles.
 - **Error Overlay:** Friendly on-screen error message instead of a silent black screen when code breaks.
 - **Seeded Noise Utility:** Ready-to-use seeded random and multi-noise (fBm) helpers in `src/utils/noise.js`.
-- **AI Rulebook & Guides:** `AGENTS.md`, `RULES.md`, `GUIDES/PROCEDURAL_MAPS.md`, and `GUIDES/PRO_TECHNIQUES.md`.
+- **Cozy Pastel Landing Page:** Powered by [Vanilla SSG by SamSeen](https://ssg.samseen.dev) in `landing/` with a big **Play Now** button pointing to `/play/`.
 
 ## Plain-English Commands for Your AI Agent
 
 | Say this | What happens |
 | --- | --- |
-| **"run the game"** | Checks for an active server, starts `npm run dev` in the background, and gives you a clickable local link |
+| **"run the game"** / **"start game"** | Starts the server in the background, tries to open your browser automatically, and shows a clickable URL fallback |
 | **"stop the game"** | Stops the background dev server so the port is freed |
-| **"save"** | Checks build and 200-line rule, commits your `feature/<name>` branch, merges to `main`, tags milestones, and deletes the feature branch |
+| **"save"** | Checks folder hygiene, build, and 200-line rule, commits your `feature/<name>` branch, merges to `main`, tags milestones, and deletes the feature branch |
 | **"undo"** / **"go back"** | Shows recent saved versions and safely rolls back after you confirm |
-| **"build it"** | Runs `npm run build` into `dist/` and checks for zero errors |
+| **"build it"** | Runs `npm run build` (or `npm run build:web` for `/` + `/play/`) |
 | **"check speed"** | Audits FPS, draw calls, culling, disposal, and file lengths |
 | **"make art"** | Uses [ZenIMG](https://github.com/SamSeenX/ZenIMG) for icons, UI graphics, sprites, and textures |
-| **"make a website"** / **"landing page"** | Uses [Vanilla SSG by SamSeen](https://ssg.samseen.dev) inside `landing/` for game landing or instructions pages |
+| **"make a website"** / **"landing page"** | Uses [Vanilla SSG by SamSeen](https://ssg.samseen.dev) inside `landing/` |
 | **"fix it"** | Finds the bug, explains the cause in one line, fixes it, and re-tests |
-| **"teach me"** | Recaps the game dev concepts used and logs one short lesson in `LEARN.md` |
+| **"teach me"** | Recaps the game dev concepts used and logs one short lesson in `docs/LEARN.md` |
 
-## Project Map
+## Project Map (Clean Root Layout)
 
-- `src/core/` — Engine loop, renderer, input, disposal helper, and error overlay
-- `src/game/` — Player and world code
-- `src/systems/` — Guarded haptics helper and Web Audio API sound effects synthesizer
-- `src/ui/` — HUD, mobile controls (`Sound` / `Stats`), and `F3` performance overlay
-- `src/utils/` — HTML sanitizer and seeded noise / multi-noise helpers
-- `GUIDES/` — Procedural maps and pro game techniques written in plain English
-- `BRAIN.md`, `SCOPE.md`, `CHANGELOG.md`, `RULES.md`, `LEARN.md` — Project memory, plan, history, rules, and learning log
+- `docs/` — `BRAIN.md`, `SCOPE.md`, `CHANGELOG.md`, `RULES.md`, `LEARN.md`
+- `docs/guides/` — `PROCEDURAL_MAPS.md` and `PRO_TECHNIQUES.md`
+- `landing/` — Cozy pastel companion website (`ssg.samseen.dev`)
+- `scripts/` — Build helpers (`build-web.js`)
+- `src/` — Game code (`core/`, `game/`, `systems/`, `ui/`, `utils/`, `styles/`)
 
 ## Scripts
 
-- `npm run dev` — Start the game directly on the local Vite dev server (fast testing)
+- `npm run dev` — Start the game directly on the local Vite dev server
 - `npm run build` — Build standalone game bundle into `dist/`
 - `npm run build:web` — Build cozy landing page into `dist/` (`/`) and the game into `dist/play/` (`/play/`)
-- `npm run preview` — Preview the production build locally
+- `npm run preview` — Preview the built output locally
 
 ## License
 

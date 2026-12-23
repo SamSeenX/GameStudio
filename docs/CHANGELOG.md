@@ -2,6 +2,17 @@
 
 Chronological record of milestones and changes.
 
+## [0.7.0] — Clean Root Layout & Auto-Open Browser Rule
+
+### Changed
+- Moved `BRAIN.md`, `SCOPE.md`, `CHANGELOG.md`, `RULES.md`, and `LEARN.md` into `docs/`
+- Moved `GUIDES/*.md` into `docs/guides/` and removed the empty `GUIDES/` folder
+- Updated all links in `AGENTS.md`, `GEMINI.md`, `CLAUDE.md`, `README.md`, and `docs/RULES.md`
+
+### Added
+- **Folder Hygiene & Zero-Clutter Rule** in `docs/RULES.md` and `AGENTS.md`
+- **Auto-open browser** instruction for `"start game"` / `"run the game"` with clickable URL fallback
+
 ## [0.6.0] — Starter Haptics & Web Audio SFX Helpers
 
 ### Added

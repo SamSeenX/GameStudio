@@ -10,14 +10,26 @@ These rules apply to every project built from this template.
 - **No Unnecessary Bloat:** Do not add heavy frameworks (React, physics engines, big UI kits) unless the game genuinely needs them and the user agrees.
 - **Vanilla ES Modules:** Keep code cleanly organized in `src/core/`, `src/game/`, `src/systems/`, `src/ui/`, `src/utils/`, and `src/styles/`.
 - **Mobile-Ready Controls:** Always keep on-screen touch controls (`src/ui/touchControls.js`) working alongside keyboard input, with `touch-action: none` and safe-area insets so games play cleanly on phones.
-- **Tactile Haptics & Web Audio:** Pair key actions (taps, jumps, pickups, hits, wins) with guarded `navigator.vibrate()` haptics and lightweight synthesized **Web Audio API** sound effects (unlocked on first user gesture, with a mute toggle and zero audio-click pops). Always pair haptics with visual juice so iOS Safari still feels snappy. See `GUIDES/PRO_TECHNIQUES.md`.
+- **Tactile Haptics & Web Audio:** Pair key actions (taps, jumps, pickups, hits, wins) with guarded `navigator.vibrate()` haptics and lightweight synthesized **Web Audio API** sound effects (unlocked on first user gesture, with a mute toggle and zero audio-click pops). Always pair haptics with visual juice so iOS Safari still feels snappy. See `docs/guides/PRO_TECHNIQUES.md`.
 
 ## 2. Modular Architecture & 200-Line Rule
 
 - **Hard Target:** Every code file (`.js`, `.ts`, `.css`, `.html`) must stay **under 200 lines**.
 - **Proactive Split:** When a file reaches ~180 lines, split it into smaller single-responsibility modules before adding more code.
-- **Docs Exemption:** Markdown workflow docs (`BRAIN.md`, `SCOPE.md`, `CHANGELOG.md`, `RULES.md`, `LEARN.md`, `README.md`, `GUIDES/*.md`) are exempt from the 200-line limit.
+- **Docs Exemption:** Markdown workflow docs (`docs/*.md`, `docs/guides/*.md`, `README.md`) are exempt from the 200-line limit.
 - **No Debug Clutter:** Remove temporary `console.log` lines before saving.
+
+## 2.5 Folder Hygiene & Zero-Clutter Rule
+
+- **Keep Root Minimal:** Root holds only `README.md`, `LICENSE`, `.gitignore`, `index.html`, `package.json`, `package-lock.json`, `vite.config.js`, and root AI entrypoints (`AGENTS.md`, `GEMINI.md`, `CLAUDE.md`).
+- **One Home Per File Type:**
+  - Project docs & memory -> `docs/` (`BRAIN.md`, `SCOPE.md`, `CHANGELOG.md`, `RULES.md`, `LEARN.md`)
+  - Learning guides -> `docs/guides/`
+  - Game code -> `src/` (`core/`, `game/`, `systems/`, `ui/`, `utils/`, `styles/`)
+  - Build & utility scripts -> `scripts/`
+  - Static media assets -> `public/assets/`
+  - Companion web pages -> `landing/`
+- **Pre-Save Check:** Never leave temporary test files, loose screenshots, or stray `.md` notes in root. Remove or file them before merging to `main`.
 
 ## 3. Performance & 60 FPS Standard
 
@@ -40,8 +52,8 @@ These rules apply to every project built from this template.
 
 ## 5. Procedural Maps & Pro Techniques
 
-- When a game needs maps, terrain, dungeons, or endless worlds, follow `GUIDES/PROCEDURAL_MAPS.md` (seeded PRNG + multi-noise / fBm octaves + chunk unloading).
-- Even if the user does not know the words for pro techniques (coyote time, input buffering, hitstop, screen shake, state machines), apply them when they make the game feel better and briefly tell the user what you added. See `GUIDES/PRO_TECHNIQUES.md`.
+- When a game needs maps, terrain, dungeons, or endless worlds, follow `docs/guides/PROCEDURAL_MAPS.md` (seeded PRNG + multi-noise / fBm octaves + chunk unloading).
+- Even if the user does not know the words for pro techniques (coyote time, input buffering, hitstop, screen shake, state machines), apply them when they make the game feel better and briefly tell the user what you added. See `docs/guides/PRO_TECHNIQUES.md`.
 
 ## 6. Security & Error Resilience
 
@@ -72,5 +84,6 @@ These rules apply to every project built from this template.
 
 - **TLDR First:** Every reply starts with 2 to 3 concise bullets before details.
 - **Playable First:** Build the smallest playable version first (move, goal, restart) before polishing menus or particles.
-- **Teach as You Go:** Introduce 1 new game dev term per milestone and log it in `LEARN.md`.
+- **Teach as You Go:** Introduce 1 new game dev term per milestone and log it in `docs/LEARN.md`.
 - **No Jargon Walls:** Keep explanations short, friendly, and backed by everyday analogies.
+- **Auto-Open Browser on Start:** On **"run the game" / "start game"**, try opening the local URL in the default browser (`open <url>` on macOS, `start <url>` on Windows, `xdg-open <url>` on Linux) and always print the clickable URL as a fallback.
