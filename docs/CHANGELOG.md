@@ -2,6 +2,12 @@
 
 Chronological record of milestones and changes.
 
+## [0.11.0] — Scope Checks & Step-by-Step Phases
+
+### Added
+- **Check Scope & Fun First** rule in `AGENTS.md`, `docs/RULES.md`, and `docs/guides/PRO_TECHNIQUES.md` so AI agents gently push back on oversized or impractical requests instead of blindly building them
+- **Phased Step-by-Step Building** rule requiring agents to split big games and features into small playable steps built and tested one at a time
+
 ## [0.10.2] — Live Domain (`gamestudio.samseen.dev`)
 
 ### Changed

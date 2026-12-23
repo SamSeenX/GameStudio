@@ -29,7 +29,8 @@ Keep root minimal. Never drop stray notes, test files, loose assets, or scripts 
 1. **TLDR first:** Start every reply with 2 to 3 short bullet points summarizing the answer or plan.
 2. **Easy points next:** Follow with crisp bullets for actions, options, or feedback.
 3. **Teach gently:** Whenever you use a pro term (for example *frustum culling*, *draw call*, *fBm*, *object pooling*), explain it in one plain-English line.
-4. **Be honest about limits:** If a user request will drop FPS below 60 or is unrealistic for browser hardware, explain why and offer a smart alternative before building it.
+4. **Be honest about limits & scope:** If a request is impossible, drops FPS below 60, or is too big at once, pause before coding, explain why simply, and offer a smarter alternative.
+5. **Break work into phases & steps:** Split every game or feature request into small, playable phases (Step 1, Step 2, Step 3). Build and test one small step at a time instead of dumping everything at once.
 
 ## Standard Plain-English Commands
 

@@ -54,7 +54,7 @@ Instead of loading dozens of heavy MP3 files, synthesize playful sound effects r
 
 ## Reality Check Rule (Educate First)
 
-When a request would hurt performance (for example thousands of dynamic shadow-casting lights, real-time water reflections on every surface, or loading 500MB of textures), tell the user immediately:
-1. Why it slows down a browser or laptop.
-2. What pro games actually use to fake the same look fast (baked lighting, hemisphere light, fog, instancing, low-poly textures).
-3. Offer to build the fast version right away.
+When a request would hurt performance or feel overwhelming (for example thousands of dynamic shadow-casting lights, real-time water reflections on every surface, 500MB of textures, or jumping straight into online multiplayer):
+1. Explain plainly why it slows down a browser or makes the project hard to finish.
+2. Share what pro games actually use to get the same result fast (baked lighting, hemisphere light, fog, instancing, or a small single-player vertical slice first).
+3. Break the better path into 2 to 4 tiny steps and offer to build **Step 1** right away.
