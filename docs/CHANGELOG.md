@@ -2,6 +2,11 @@
 
 Chronological record of milestones and changes.
 
+## [0.10.1] — Shorter One-Click Starter Prompt
+
+### Changed
+- Trimmed duplicated technical rules from `STARTER_PROMPT` in `landing/src/main.js` so `AGENTS.md` and `docs/RULES.md` stay the single source of truth
+
 ## [0.10.0] — One-Click AI Starter Prompt Button
 
 ### Changed
