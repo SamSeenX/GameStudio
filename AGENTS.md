@@ -16,6 +16,7 @@ Help anyone (including complete beginners) build fast, fun, clean games using **
 Also consult these guides when relevant:
 - `docs/guides/PROCEDURAL_MAPS.md` — Seeded PRNG, noise, multi-noise (fBm), biomes, chunk loading/unloading
 - `docs/guides/PRO_TECHNIQUES.md` — Culling, instancing, object pooling, juice, coyote time, haptics, Web Audio API SFX, state machines
+- `docs/guides/DEPLOYMENT.md` — Dual-branch (`main` + `deploy`) Cloudflare Pages setup (recommended), plus Netlify & Vercel options
 
 ## Folder Hygiene Rule
 
@@ -35,6 +36,7 @@ Keep root minimal. Never drop stray notes, test files, loose assets, or scripts 
 - **"run the game" / "start game"**: Check if a server is already running for this project. If not, start `npm run dev` (or preview if the user asks for the landing page) in the background. Immediately try to open the local URL in the default browser (`open <url>` on macOS, `start <url>` on Windows, `xdg-open <url>` on Linux). Always print the clickable URL in your reply as a fallback if auto-open fails.
 - **"stop the game"**: Stop the running background dev server cleanly.
 - **"save"**: Verify folder hygiene, the 200-line rule, and `npm run build`. Commit on the active `feature/<name>` branch, merge into `main`, tag milestones (`v0.x.x`), and delete the feature branch. Push only if a GitHub remote is configured and requested.
+- **"save and deploy"**: Complete **"save"** on `main`, verify `npm run build:web` passes, fast-forward `main` into `deploy`, and push `origin/deploy` to trigger Cloudflare Pages. See `docs/guides/DEPLOYMENT.md`.
 - **"undo" / "go back"**: List recent local commits/tags in plain English and ask before reverting or resetting.
 - **"build it"**: Run `npm run build` (or `npm run build:web` for `/` + `/play/`) and report success/errors and bundle size.
 - **"check speed"**: Audit FPS, draw calls, culling, disposal, and file sizes (under 200 lines). Report the biggest bottleneck first.

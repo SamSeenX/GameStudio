@@ -17,7 +17,7 @@ Defines what belongs in this project right now, what comes next, and what stays 
 - Recursive Three.js `.dispose()` helper
 - Seeded PRNG + 2D multi-noise (fBm) utility
 - Core docs (`README.md`, `AGENTS.md`, `GEMINI.md`, `CLAUDE.md`, `docs/*.md`)
-- Practical guides (`docs/guides/PROCEDURAL_MAPS.md`, `docs/guides/PRO_TECHNIQUES.md`)
+- Practical guides (`docs/guides/PROCEDURAL_MAPS.md`, `docs/guides/PRO_TECHNIQUES.md`, `docs/guides/DEPLOYMENT.md`)
 
 ## Backlog (Ideas to Pick From Next)
 

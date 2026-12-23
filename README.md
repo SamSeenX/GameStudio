@@ -33,6 +33,7 @@ A beginner-friendly, performance-first game-making template built for Vite, Thre
 | **"run the game"** / **"start game"** | Starts the server in the background, tries to open your browser automatically, and shows a clickable URL fallback |
 | **"stop the game"** | Stops the background dev server so the port is freed |
 | **"save"** | Checks folder hygiene, build, and 200-line rule, commits your `feature/<name>` branch, merges to `main`, tags milestones, and deletes the feature branch |
+| **"save and deploy"** | Completes **"save"**, verifies `npm run build:web`, fast-forwards `deploy`, and pushes to trigger Cloudflare Pages |
 | **"undo"** / **"go back"** | Shows recent saved versions and safely rolls back after you confirm |
 | **"build it"** | Runs `npm run build` (or `npm run build:web` for `/` + `/play/`) |
 | **"check speed"** | Audits FPS, draw calls, culling, disposal, and file lengths |
@@ -44,7 +45,7 @@ A beginner-friendly, performance-first game-making template built for Vite, Thre
 ## Project Map (Clean Root Layout)
 
 - `docs/` — `BRAIN.md`, `SCOPE.md`, `CHANGELOG.md`, `RULES.md`, `LEARN.md`
-- `docs/guides/` — `PROCEDURAL_MAPS.md` and `PRO_TECHNIQUES.md`
+- `docs/guides/` — `PROCEDURAL_MAPS.md`, `PRO_TECHNIQUES.md`, and `DEPLOYMENT.md`
 - `landing/` — Cozy pastel companion website (`ssg.samseen.dev`)
 - `scripts/` — Build helpers (`build-web.js`)
 - `src/` — Game code (`core/`, `game/`, `systems/`, `ui/`, `utils/`, `styles/`)
