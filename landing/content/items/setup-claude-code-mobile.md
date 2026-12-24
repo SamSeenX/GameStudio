@@ -69,3 +69,7 @@ Claude Code automatically reads `CLAUDE.md`, `AGENTS.md`, and `docs/RULES.md`. S
 - `Ctrl+b` then `c` — Create a second window for `npm run dev`
 - `Ctrl+b` then `n` — Switch between Claude Code and your dev server
 - `Ctrl+b` then `d` — Detach without stopping your running game
+
+## New to Terminal Commands?
+
+Check the [Linux, Termux & tmux Cheat Sheet](/items/linux-tmux-cheatsheet/) for quick copy-paste references like `ls`, `cd`, `mkdir`, and `npm`.

@@ -70,3 +70,7 @@ Or simply ask Antigravity **"run the game"** and open the local link in your mob
 - `Ctrl+b` then `c` — Open a new terminal window (one for AI, one for Vite)
 - `Ctrl+b` then `n` — Switch to the next window
 - `Ctrl+b` then `d` — Detach safely while everything keeps running
+
+## New to Terminal Commands?
+
+Check the [Linux, Termux & tmux Cheat Sheet](/items/linux-tmux-cheatsheet/) for quick copy-paste references like `ls`, `cd`, `mkdir`, and `npm`.

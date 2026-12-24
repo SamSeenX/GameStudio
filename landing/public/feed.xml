@@ -5,7 +5,7 @@
     <link>https://gamestudio.samseen.dev</link>
     <description>Latest content and architecture updates from GameStudio by SamSeen.</description>
     <atom:link href="https://gamestudio.samseen.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 04:32:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:36:48 GMT</lastBuildDate>
     <item>
       <title><![CDATA[Zero Hydration Architecture]]></title>
       <link>https://gamestudio.samseen.dev/items/item-one/</link>
@@ -26,6 +26,13 @@
       <guid>https://gamestudio.samseen.dev/items/item-two/</guid>
       <description><![CDATA[A deep dive into static HTML crawling benefits, semantic landmark tags, and explicit dimensions to safeguard your AdSense revenue and Core Web Vitals.]]></description>
       <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Linux, Termux & tmux Cheat Sheet for Beginners]]></title>
+      <link>https://gamestudio.samseen.dev/items/linux-tmux-cheatsheet/</link>
+      <guid>https://gamestudio.samseen.dev/items/linux-tmux-cheatsheet/</guid>
+      <description><![CDATA[Beginner-friendly Linux, Unix, Termux, and tmux command cheat sheet with one-click Copy buttons for managing GameStudio projects on Android mobile, tablet, or SSH.]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title><![CDATA[Set Up Antigravity on Mobile & Tablet with tmux]]></title>
