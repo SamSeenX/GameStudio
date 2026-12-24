@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Set Up Claude Code on Mobile & Tablet with tmux | VanillaSSG</title>
+  <meta name="description" content="Beginner-friendly guide to installing Termux, tmux, Node.js, and Claude Code CLI on Android mobile or tablet to build games with GameStudio by SamSeen.">
+    <!-- Search Engine Directives -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+
+  <!-- Canonical & OpenGraph -->
+  <meta property="og:site_name" content="GameStudio by SamSeen">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Set Up Claude Code on Mobile & Tablet with tmux | VanillaSSG">
+  <meta property="og:description" content="Beginner-friendly guide to installing Termux, tmux, Node.js, and Claude Code CLI on Android mobile or tablet to build games with GameStudio by SamSeen.">
+  <meta property="og:url" content="https://gamestudio.samseen.dev/items/setup-claude-code-mobile.html">
+  <meta property="og:image" content="https://gamestudio.samseen.dev/og-thumbnail.png">
+  <meta property="og:image:width" content="256">
+  <meta property="og:image:height" content="256">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="GameStudio by SamSeen Emblem">
+
+  <!-- Twitter Compact Card (Side-by-Side Thumbnail) -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Set Up Claude Code on Mobile & Tablet with tmux | VanillaSSG">
+  <meta name="twitter:description" content="Beginner-friendly guide to installing Termux, tmux, Node.js, and Claude Code CLI on Android mobile or tablet to build games with GameStudio by SamSeen.">
+  <meta name="twitter:image" content="https://gamestudio.samseen.dev/og-thumbnail.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script>(function(){var b={paper:'#f4f3ef',expressive:'#eef4f2',graphite:'#111518'},c={paper:'light',expressive:'light',graphite:'dark'},t='paper';try{var s=localStorage.getItem('app-theme');if(s&&b[s])t=s;else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='graphite';}catch(e){}var r=document.documentElement;r.dataset.ui=t;r.style.backgroundColor=b[t];r.style.colorScheme=c[t];})();</script>
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="canonical" href="https://gamestudio.samseen.dev/items/setup-claude-code-mobile.html">
+
+  <!-- Agentic Resource Discovery & LLM Directives -->
+  <link rel="ard" type="application/json" href="https://gamestudio.samseen.dev/.well-known/ard.json">
+  <link rel="alternate" type="text/plain" href="https://gamestudio.samseen.dev/llms.txt" title="LLM Content Manifest">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Set Up Claude Code on Mobile & Tablet with tmux",
+  "description": "Beginner-friendly guide to installing Termux, tmux, Node.js, and Claude Code CLI on Android mobile or tablet to build games with GameStudio by SamSeen.",
+  "datePublished": "2026-12-24",
+  "mainEntityOfPage": "https://gamestudio.samseen.dev/items/setup-claude-code-mobile/",
+  "author": {
+    "@type": "Organization",
+    "name": "GameStudio by SamSeen Community"
+  },
+  "wordCount": 231,
+  "timeRequired": "PT2M"
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://gamestudio.samseen.dev/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Items",
+      "item": "https://gamestudio.samseen.dev/items/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Set Up Claude Code on Mobile & Tablet with tmux",
+      "item": "https://gamestudio.samseen.dev/items/setup-claude-code-mobile/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="header-container">
+    <a href="/" class="brand-logo" aria-label="GameStudio by SamSeen Home">
+      <span aria-hidden="true" style="font-size: 20px;">🎮</span>
+      <span class="logo-text">GameStudio</span>
+    </a>
+    <nav id="site-nav" class="site-nav" aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li><a href="/items/" class="nav-link active" aria-current="page">Guides</a></li>
+        <li><a href="/about.html" class="nav-link">About</a></li>
+        <li><a href="/changelog.html" class="nav-link">Changelog</a></li>
+        <li><a href="https://github.com/SamSeenX/GameStudio" class="nav-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="theme-switcher-pill" role="group" aria-label="Pastel Theme Switcher">
+        <button type="button" class="theme-swatch-btn" data-theme="paper" title="Peach Cream" aria-label="Switch to Peach Cream theme" aria-pressed="true" style="--swatch-bg: #ffd6ba; --swatch-accent: #e86387;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="expressive" title="Mint Matcha" aria-label="Switch to Mint Matcha theme" aria-pressed="false" style="--swatch-bg: #c6f3df; --swatch-accent: #2ea87f;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="graphite" title="Lavender Cloud" aria-label="Switch to Lavender Cloud theme" aria-pressed="false" style="--swatch-bg: #e8dfff; --swatch-accent: #7f63d8;"></button>
+      </div>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </div>
+</header>
+  <main class="container">
+    <article class="page-header">
+      <div style="display: flex; gap: 0.75rem; align-items: center; margin-bottom: 0.5rem;">
+        <span class="badge" style="color: var(--accent); font-weight: 600; text-transform: uppercase; font-size: 0.85rem;">Mobile Setup</span>
+        <span style="color: var(--text-secondary); font-size: 0.85rem;">&bull;</span>
+        <span style="color: var(--text-secondary); font-size: 0.85rem;">2 min read</span>
+      </div>
+      <h1>Set Up Claude Code on Mobile & Tablet with tmux</h1>
+      <p style="color: var(--text-secondary);">Run Claude Code inside Termux and tmux to build Vite and Three.js games from your phone or tablet.</p>
+    </article>
+    <div class="prose">
+      <p>Use <strong>Claude Code</strong> on your phone or tablet with <strong>Termux</strong> and <strong>tmux</strong> to build and test <strong>GameStudio by SamSeen</strong> games anywhere.</p>
+<h2>1. Install Termux (Android)</h2>
+<p>Download <strong>Termux</strong> from F-Droid so you get current packages. On iPad or iOS, connect over SSH to a Linux/macOS computer.</p>
+<p>Update packages first:</p>
+<p>``<code>bash<br>pkg update && pkg upgrade -y<br></code>`<code></p>
+<h2>2. Install tmux, Git, and Node.js</h2>
+<p></code>`<code>bash<br>pkg install -y tmux git nodejs-lts curl<br></code>`<code></p>
+<p><strong>Why tmux?</strong> <strong>tmux</strong> keeps Claude Code and your Vite dev server alive even when you switch to your mobile browser to playtest your game.</p>
+<p>Start a session:</p>
+<p></code>`<code>bash<br>tmux new -s gamestudio<br></code>`<code></p>
+<p>To jump back in later:</p>
+<p></code>`<code>bash<br>tmux attach -t gamestudio<br></code>`<code></p>
+<h2>3. Install Claude Code CLI</h2>
+<p>Install Claude Code globally with npm:</p>
+<p></code>`<code>bash<br>npm install -g @anthropic-ai/claude-code<br></code>`<code></p>
+<p>Run it inside your project folder and complete sign-in:</p>
+<p></code>`<code>bash<br>claude<br></code>`<code></p>
+<h2>4. Clone GameStudio & Start Building</h2>
+<p></code>`<code>bash<br>git clone https://github.com/SamSeenX/GameStudio.git my-game<br>cd my-game<br>npm install<br>claude<br></code>`<code></p>
+<p>Claude Code automatically reads </code>CLAUDE.md<code>, </code>AGENTS.md<code>, and </code>docs/RULES.md<code>. Say <strong>"run the game"</strong> to start Vite, or paste the one-click starter prompt from the home page.</p>
+<h2>Helpful tmux Shortcuts</h2>
+<ul><li></code>Ctrl+b<code> then </code>c<code> — Create a second window for </code>npm run dev<code></li><li></code>Ctrl+b<code> then </code>n<code> — Switch between Claude Code and your dev server</li><li></code>Ctrl+b<code> then </code>d` — Detach without stopping your running game</li></ul>
+      <p style="margin-top: 2rem;"><a href="/items/" class="btn btn-secondary">&larr; Back to Collection</a></p>
+    </div>
+  </main>
+  <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span aria-hidden="true">🎮</span>
+        <span>GameStudio by SamSeen</span>
+      </div>
+      <p class="footer-tagline">A cozy starter kit for making fast, fun games.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer Navigation">
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/changelog.html">Changelog</a>
+      <a href="https://ssg.samseen.dev" target="_blank" rel="noopener noreferrer">VanillaSSG ↗</a>
+      <a href="https://github.com/SamSeenX/GameStudio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-credit">
+      <span>&copy; 2026 GameStudio by SamSeen. Made with care for young builders.</span>
+    </p>
+    <div class="footer-legal">
+      <a href="https://github.com/SamSeenX/ZenIMG" target="_blank" rel="noopener noreferrer">ZenIMG ↗</a>
+      <a href="https://github.com/SamSeenX/GameStudio/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License ↗</a>
+    </div>
+  </div>
+</footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
