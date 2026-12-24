@@ -33,6 +33,20 @@ export function parseFrontmatter(rawContent) {
 export function renderMarkdown(markdown) {
   let html = markdown;
 
+  // Fenced code blocks (extracted first so inner content is untouched)
+  const codeBlocks = [];
+  html = html.replace(/```([a-zA-Z0-9_-]*)\r?\n([\s\S]*?)```/g, (_, lang, code) => {
+    const escaped = code
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .trimEnd();
+    const langAttr = lang ? ` class="language-${lang}"` : '';
+    const token = `__CODE_BLOCK_${codeBlocks.length}__`;
+    codeBlocks.push(`<pre><code${langAttr}>${escaped}</code></pre>`);
+    return token;
+  });
+
   // Headings
   html = html.replace(/^### (.*$)/gim, '<h3>$1</h3>');
   html = html.replace(/^## (.*$)/gim, '<h2>$1</h2>');
@@ -72,13 +86,17 @@ export function renderMarkdown(markdown) {
   const formattedBlocks = blocks.map(block => {
     const trimmed = block.trim();
     if (!trimmed) return '';
-    if (trimmed.startsWith('<h') || trimmed.startsWith('<ul') || trimmed.startsWith('<li') || trimmed.startsWith('<picture')) {
+    if (trimmed.startsWith('<h') || trimmed.startsWith('<ul') || trimmed.startsWith('<li') || trimmed.startsWith('<picture') || trimmed.startsWith('__CODE_BLOCK_')) {
       return trimmed;
     }
     return `<p>${trimmed.replace(/\n/g, '<br>')}</p>`;
   });
 
-  return formattedBlocks.filter(Boolean).join('\n');
+  let result = formattedBlocks.filter(Boolean).join('\n');
+  codeBlocks.forEach((block, i) => {
+    result = result.replace(`__CODE_BLOCK_${i}__`, block);
+  });
+  return result;
 }
 
 export function calculateReadingMetrics(text) {

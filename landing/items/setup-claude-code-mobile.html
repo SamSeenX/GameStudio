@@ -124,24 +124,27 @@
 <h2>1. Install Termux (Android)</h2>
 <p>Download <strong>Termux</strong> from F-Droid so you get current packages. On iPad or iOS, connect over SSH to a Linux/macOS computer.</p>
 <p>Update packages first:</p>
-<p>``<code>bash<br>pkg update && pkg upgrade -y<br></code>`<code></p>
+<pre><code class="language-bash">pkg update &amp;&amp; pkg upgrade -y</code></pre>
 <h2>2. Install tmux, Git, and Node.js</h2>
-<p></code>`<code>bash<br>pkg install -y tmux git nodejs-lts curl<br></code>`<code></p>
+<pre><code class="language-bash">pkg install -y tmux git nodejs-lts curl</code></pre>
 <p><strong>Why tmux?</strong> <strong>tmux</strong> keeps Claude Code and your Vite dev server alive even when you switch to your mobile browser to playtest your game.</p>
 <p>Start a session:</p>
-<p></code>`<code>bash<br>tmux new -s gamestudio<br></code>`<code></p>
+<pre><code class="language-bash">tmux new -s gamestudio</code></pre>
 <p>To jump back in later:</p>
-<p></code>`<code>bash<br>tmux attach -t gamestudio<br></code>`<code></p>
+<pre><code class="language-bash">tmux attach -t gamestudio</code></pre>
 <h2>3. Install Claude Code CLI</h2>
 <p>Install Claude Code globally with npm:</p>
-<p></code>`<code>bash<br>npm install -g @anthropic-ai/claude-code<br></code>`<code></p>
+<pre><code class="language-bash">npm install -g @anthropic-ai/claude-code</code></pre>
 <p>Run it inside your project folder and complete sign-in:</p>
-<p></code>`<code>bash<br>claude<br></code>`<code></p>
+<pre><code class="language-bash">claude</code></pre>
 <h2>4. Clone GameStudio & Start Building</h2>
-<p></code>`<code>bash<br>git clone https://github.com/SamSeenX/GameStudio.git my-game<br>cd my-game<br>npm install<br>claude<br></code>`<code></p>
-<p>Claude Code automatically reads </code>CLAUDE.md<code>, </code>AGENTS.md<code>, and </code>docs/RULES.md<code>. Say <strong>"run the game"</strong> to start Vite, or paste the one-click starter prompt from the home page.</p>
+<pre><code class="language-bash">git clone https://github.com/SamSeenX/GameStudio.git my-game
+cd my-game
+npm install
+claude</code></pre>
+<p>Claude Code automatically reads <code>CLAUDE.md</code>, <code>AGENTS.md</code>, and <code>docs/RULES.md</code>. Say <strong>"run the game"</strong> to start Vite, or paste the one-click starter prompt from the home page.</p>
 <h2>Helpful tmux Shortcuts</h2>
-<ul><li></code>Ctrl+b<code> then </code>c<code> — Create a second window for </code>npm run dev<code></li><li></code>Ctrl+b<code> then </code>n<code> — Switch between Claude Code and your dev server</li><li></code>Ctrl+b<code> then </code>d` — Detach without stopping your running game</li></ul>
+<ul><li><code>Ctrl+b</code> then <code>c</code> — Create a second window for <code>npm run dev</code></li><li><code>Ctrl+b</code> then <code>n</code> — Switch between Claude Code and your dev server</li><li><code>Ctrl+b</code> then <code>d</code> — Detach without stopping your running game</li></ul>
       <p style="margin-top: 2rem;"><a href="/items/" class="btn btn-secondary">&larr; Back to Collection</a></p>
     </div>
   </main>
