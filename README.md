@@ -44,15 +44,16 @@ A beginner-friendly, performance-first game-making template built for Vite, Thre
 
 ## Project Map (Clean Root Layout)
 
-- `docs/` — `BRAIN.md`, `SCOPE.md`, `CHANGELOG.md`, `RULES.md`, `LEARN.md`
-- `docs/guides/` — `PROCEDURAL_MAPS.md`, `PRO_TECHNIQUES.md`, and `DEPLOYMENT.md`
+- `docs/` — `BRAIN.md`, `SCOPE.md`, `CHANGELOG.md`, `RULES.md`, `LEARN.md`, `PROMPT_IDEAS.md`
+- `docs/guides/` — `PROCEDURAL_MAPS.md`, `PRO_TECHNIQUES.md`, `CANVAS_2D.md`, and `DEPLOYMENT.md`
 - `landing/` — Cozy pastel companion website (`ssg.samseen.dev`)
-- `scripts/` — Build helpers (`build-web.js`)
+- `scripts/` — Build & hygiene helpers (`build-web.js`, `check-template.js`)
 - `src/` — Game code (`core/`, `game/`, `systems/`, `ui/`, `utils/`, `styles/`)
 
 ## Scripts
 
 - `npm run dev` — Start the game directly on the local Vite dev server
+- `npm run check` — Verify root folder hygiene and the 200-line per file rule
 - `npm run build` — Build standalone game bundle into `dist/`
 - `npm run build:web` — Build cozy landing page into `dist/` (`/`) and the game into `dist/play/` (`/play/`)
 - `npm run preview` — Preview the built output locally

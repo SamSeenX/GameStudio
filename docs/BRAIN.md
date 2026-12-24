@@ -19,6 +19,8 @@ Provide a clean, fast, beginner-friendly game starter powered by Vite and Three.
 - **Cleanup (`src/core/dispose.js`):** Recursive Three.js geometry/material/texture disposal helper to prevent GPU memory leaks.
 - **Noise (`src/utils/noise.js`):** Seeded Mulberry32 PRNG, 2D value noise, and multi-octave fBm helper ready for procedural maps.
 - **Haptics & Audio (`src/systems/haptics.js`, `src/systems/audio.js`):** Guarded, throttled `navigator.vibrate()` helper and zero-asset Web Audio API synthesizer unlocked on first gesture with a mobile mute toggle.
+- **State Machine & Object Pool (`src/core/gameState.js`, `src/systems/pool.js`):** Reusable `MENU` / `PLAYING` / `PAUSED` / `GAME_OVER` switcher and zero-GC object pool for projectiles, coins, and particles.
+- **Hygiene Check (`scripts/check-template.js`):** Automated `npm run check` verifying clean root and the 200-line limit across `src/` and `scripts/`.
 - **UI (`src/ui/hud.js`, `src/ui/perfOverlay.js`):** Minimal title/controls HUD and toggleable `F3` FPS/draw-call monitor.
 
 ## Key Decisions

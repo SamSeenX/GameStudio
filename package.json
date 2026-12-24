@@ -1,13 +1,14 @@
 {
   "name": "gamestudio-by-samseen",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Beginner-friendly, 60 FPS Vite + Three.js (or 2D Canvas) game-making template with AI rules, procedural map guides, and progressive learning.",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "build:web": "node scripts/build-web.js",
+    "check": "node scripts/check-template.js",
     "preview": "vite preview"
   },
   "dependencies": {

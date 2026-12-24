@@ -2,6 +2,15 @@
 
 Chronological record of milestones and changes.
 
+## [1.0.0] — Complete GameStudio Template Kit
+
+### Added
+- `src/core/gameState.js` — Clean `MENU` / `PLAYING` / `PAUSED` / `GAME_OVER` state machine with transition listeners
+- `src/systems/pool.js` — Reusable object pool helper for bullets, coins, enemies, and particles
+- `docs/PROMPT_IDEAS.md` — 10 fun copy-paste starter prompts (5 for 3D Three.js, 5 for 2D Canvas)
+- `docs/guides/CANVAS_2D.md` — High-DPI 2D HTML5 Canvas guide with fast collision checks and module reuse
+- `scripts/check-template.js` and `npm run check` — Automated root hygiene and 200-line rule verifier
+
 ## [0.11.0] — Scope Checks & Step-by-Step Phases
 
 ### Added
