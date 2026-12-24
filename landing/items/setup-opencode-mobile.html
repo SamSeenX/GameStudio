@@ -124,24 +124,27 @@
 <h2>1. Install Termux (Android)</h2>
 <p>Install <strong>Termux</strong> from F-Droid for up-to-date packages. On iPad or iOS, use an SSH client pointing to a remote Linux/macOS machine.</p>
 <p>Update Termux packages first:</p>
-<p>``<code>bash<br>pkg update && pkg upgrade -y<br></code>`<code></p>
+<pre><code class="language-bash">pkg update &amp;&amp; pkg upgrade -y</code></pre>
 <h2>2. Install tmux, Git, and Node.js</h2>
-<p></code>`<code>bash<br>pkg install -y tmux git nodejs-lts curl<br></code>`<code></p>
+<pre><code class="language-bash">pkg install -y tmux git nodejs-lts curl</code></pre>
 <p><strong>Why tmux?</strong> <strong>tmux</strong> keeps OpenCode and your local Vite game server running when you switch between the terminal and your mobile browser.</p>
 <p>Start a session:</p>
-<p></code>`<code>bash<br>tmux new -s gamestudio<br></code>`<code></p>
+<pre><code class="language-bash">tmux new -s gamestudio</code></pre>
 <p>To re-attach after switching apps or restarting your terminal:</p>
-<p></code>`<code>bash<br>tmux attach -t gamestudio<br></code>`<code></p>
+<pre><code class="language-bash">tmux attach -t gamestudio</code></pre>
 <h2>3. Install OpenCode CLI</h2>
 <p>Install OpenCode using the official installer script:</p>
-<p></code>`<code>bash<br>curl -fsSL https://opencode.ai/install | bash<br></code>`<code></p>
+<pre><code class="language-bash">curl -fsSL https://opencode.ai/install | bash</code></pre>
 <p>Restart your shell or reload your profile, then launch OpenCode:</p>
-<p></code>`<code>bash<br>opencode<br></code>`<code></p>
+<pre><code class="language-bash">opencode</code></pre>
 <h2>4. Clone GameStudio & Start Building</h2>
-<p></code>`<code>bash<br>git clone https://github.com/SamSeenX/GameStudio.git my-game<br>cd my-game<br>npm install<br>opencode<br></code>`<code></p>
-<p>OpenCode picks up </code>AGENTS.md<code> and </code>docs/RULES.md<code> automatically. Paste the starter prompt from the home page or say <strong>"run the game"</strong> to start playing locally.</p>
+<pre><code class="language-bash">git clone https://github.com/SamSeenX/GameStudio.git my-game
+cd my-game
+npm install
+opencode</code></pre>
+<p>OpenCode picks up <code>AGENTS.md</code> and <code>docs/RULES.md</code> automatically. Paste the starter prompt from the home page or say <strong>"run the game"</strong> to start playing locally.</p>
 <h2>Helpful tmux Shortcuts</h2>
-<ul><li></code>Ctrl+b<code> then </code>c<code> — Open a new window for </code>npm run dev<code></li><li></code>Ctrl+b<code> then </code>n<code> — Cycle between OpenCode and your game server</li><li></code>Ctrl+b<code> then </code>d` — Detach safely while everything stays running</li></ul>
+<ul><li><code>Ctrl+b</code> then <code>c</code> — Open a new window for <code>npm run dev</code></li><li><code>Ctrl+b</code> then <code>n</code> — Cycle between OpenCode and your game server</li><li><code>Ctrl+b</code> then <code>d</code> — Detach safely while everything stays running</li></ul>
       <p style="margin-top: 2rem;"><a href="/items/" class="btn btn-secondary">&larr; Back to Collection</a></p>
     </div>
   </main>
