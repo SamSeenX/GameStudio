@@ -2,6 +2,12 @@
 
 Chronological record of milestones and changes.
 
+## [1.2.0] — Linux, Termux & tmux Cheat Sheet
+
+### Added
+- Dedicated `/items/linux-tmux-cheatsheet/` reference page with copy-paste cards for `ls`, `cd`, `mkdir`, `cp`, `mv`, `rm`, `npm`, and `tmux`
+- Linked the cheat sheet at the bottom of all 3 mobile/tablet setup guides (Antigravity, Claude Code, OpenCode)
+
 ## [1.1.0] — Mobile & Tablet Agent Setup Guides (SEO Pages)
 
 ### Added

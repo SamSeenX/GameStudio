@@ -69,3 +69,7 @@ OpenCode picks up `AGENTS.md` and `docs/RULES.md` automatically. Paste the start
 - `Ctrl+b` then `c` — Open a new window for `npm run dev`
 - `Ctrl+b` then `n` — Cycle between OpenCode and your game server
 - `Ctrl+b` then `d` — Detach safely while everything stays running
+
+## New to Terminal Commands?
+
+Check the [Linux, Termux & tmux Cheat Sheet](/items/linux-tmux-cheatsheet/) for quick copy-paste references like `ls`, `cd`, `mkdir`, and `npm`.

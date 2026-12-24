@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linux, Termux & tmux Cheat Sheet for Beginners | VanillaSSG</title>
+  <meta name="description" content="Beginner-friendly Linux, Unix, Termux, and tmux command cheat sheet with one-click Copy buttons for managing GameStudio projects on Android mobile, tablet, or SSH.">
+    <!-- Search Engine Directives -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+
+  <!-- Canonical & OpenGraph -->
+  <meta property="og:site_name" content="GameStudio by SamSeen">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Linux, Termux & tmux Cheat Sheet for Beginners | VanillaSSG">
+  <meta property="og:description" content="Beginner-friendly Linux, Unix, Termux, and tmux command cheat sheet with one-click Copy buttons for managing GameStudio projects on Android mobile, tablet, or SSH.">
+  <meta property="og:url" content="https://gamestudio.samseen.dev/items/linux-tmux-cheatsheet.html">
+  <meta property="og:image" content="https://gamestudio.samseen.dev/og-thumbnail.png">
+  <meta property="og:image:width" content="256">
+  <meta property="og:image:height" content="256">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="GameStudio by SamSeen Emblem">
+
+  <!-- Twitter Compact Card (Side-by-Side Thumbnail) -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Linux, Termux & tmux Cheat Sheet for Beginners | VanillaSSG">
+  <meta name="twitter:description" content="Beginner-friendly Linux, Unix, Termux, and tmux command cheat sheet with one-click Copy buttons for managing GameStudio projects on Android mobile, tablet, or SSH.">
+  <meta name="twitter:image" content="https://gamestudio.samseen.dev/og-thumbnail.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script>(function(){var b={paper:'#f4f3ef',expressive:'#eef4f2',graphite:'#111518'},c={paper:'light',expressive:'light',graphite:'dark'},t='paper';try{var s=localStorage.getItem('app-theme');if(s&&b[s])t=s;else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='graphite';}catch(e){}var r=document.documentElement;r.dataset.ui=t;r.style.backgroundColor=b[t];r.style.colorScheme=c[t];})();</script>
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="canonical" href="https://gamestudio.samseen.dev/items/linux-tmux-cheatsheet.html">
+
+  <!-- Agentic Resource Discovery & LLM Directives -->
+  <link rel="ard" type="application/json" href="https://gamestudio.samseen.dev/.well-known/ard.json">
+  <link rel="alternate" type="text/plain" href="https://gamestudio.samseen.dev/llms.txt" title="LLM Content Manifest">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Linux, Termux & tmux Cheat Sheet for Beginners",
+  "description": "Beginner-friendly Linux, Unix, Termux, and tmux command cheat sheet with one-click Copy buttons for managing GameStudio projects on Android mobile, tablet, or SSH.",
+  "datePublished": "2026-12-24",
+  "mainEntityOfPage": "https://gamestudio.samseen.dev/items/linux-tmux-cheatsheet/",
+  "author": {
+    "@type": "Organization",
+    "name": "GameStudio by SamSeen Community"
+  },
+  "wordCount": 287,
+  "timeRequired": "PT2M"
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://gamestudio.samseen.dev/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Items",
+      "item": "https://gamestudio.samseen.dev/items/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Linux, Termux & tmux Cheat Sheet for Beginners",
+      "item": "https://gamestudio.samseen.dev/items/linux-tmux-cheatsheet/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="header-container">
+    <a href="/" class="brand-logo" aria-label="GameStudio by SamSeen Home">
+      <span aria-hidden="true" style="font-size: 20px;">🎮</span>
+      <span class="logo-text">GameStudio</span>
+    </a>
+    <nav id="site-nav" class="site-nav" aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li><a href="/items/" class="nav-link active" aria-current="page">Guides</a></li>
+        <li><a href="/about.html" class="nav-link">About</a></li>
+        <li><a href="/changelog.html" class="nav-link">Changelog</a></li>
+        <li><a href="https://github.com/SamSeenX/GameStudio" class="nav-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="theme-switcher-pill" role="group" aria-label="Pastel Theme Switcher">
+        <button type="button" class="theme-swatch-btn" data-theme="paper" title="Peach Cream" aria-label="Switch to Peach Cream theme" aria-pressed="true" style="--swatch-bg: #ffd6ba; --swatch-accent: #e86387;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="expressive" title="Mint Matcha" aria-label="Switch to Mint Matcha theme" aria-pressed="false" style="--swatch-bg: #c6f3df; --swatch-accent: #2ea87f;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="graphite" title="Lavender Cloud" aria-label="Switch to Lavender Cloud theme" aria-pressed="false" style="--swatch-bg: #e8dfff; --swatch-accent: #7f63d8;"></button>
+      </div>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </div>
+</header>
+  <main class="container">
+    <article class="page-header">
+      <div style="display: flex; gap: 0.75rem; align-items: center; margin-bottom: 0.5rem;">
+        <span class="badge" style="color: var(--accent); font-weight: 600; text-transform: uppercase; font-size: 0.85rem;">Mobile Setup</span>
+        <span style="color: var(--text-secondary); font-size: 0.85rem;">&bull;</span>
+        <span style="color: var(--text-secondary); font-size: 0.85rem;">2 min read</span>
+      </div>
+      <h1>Linux, Termux & tmux Cheat Sheet for Beginners</h1>
+      <p style="color: var(--text-secondary);">Quick copy-paste reference for ls, cd, mkdir, npm, and tmux commands when building games on mobile or tablet.</p>
+    </article>
+    <div class="prose">
+      <p>New to the terminal? Bookmark this page for quick copy-paste commands in <strong>Termux</strong>, <strong>Linux</strong>, <strong>macOS</strong>, or <strong>SSH</strong>.</p>
+<h2>Moving Around Folders</h2>
+<p>See what files are inside the current folder:</p>
+<pre><code class="language-bash">ls -la</code></pre>
+<p>Move into a folder:</p>
+<pre><code class="language-bash">cd my-game</code></pre>
+<p>Go back up one folder:</p>
+<pre><code class="language-bash">cd ..</code></pre>
+<p>Print the full path of where you are right now:</p>
+<pre><code class="language-bash">pwd</code></pre>
+<h2>Creating & Managing Files</h2>
+<p>Create a new folder:</p>
+<pre><code class="language-bash">mkdir my-folder</code></pre>
+<p>Read a text file right in the terminal:</p>
+<pre><code class="language-bash">cat README.md</code></pre>
+<p>Copy a file:</p>
+<pre><code class="language-bash">cp old-file.txt new-file.txt</code></pre>
+<p>Rename or move a file:</p>
+<pre><code class="language-bash">mv old-name.txt new-name.txt</code></pre>
+<p>Delete a file (careful — there is no Trash bin in the terminal):</p>
+<pre><code class="language-bash">rm file-name.txt</code></pre>
+<h2>Running Your Game</h2>
+<p>Install project packages once:</p>
+<pre><code class="language-bash">npm install</code></pre>
+<p>Start the local Vite dev server:</p>
+<pre><code class="language-bash">npm run dev</code></pre>
+<p>Check folder hygiene and the <a href="/items/item-three/" class="cross-ref-link" title="Explore 200-line Rule Best Practices">200-line</a> per file rule:</p>
+<pre><code class="language-bash">npm run check</code></pre>
+<p>Build the landing page (<code>/</code>) and game (<code>/play/</code>):</p>
+<pre><code class="language-bash">npm run build:web</code></pre>
+<p>Stop a running server or stuck command: press <strong><code>Ctrl + c</code></strong>.</p>
+<h2>tmux Essentials (Keep Sessions Alive)</h2>
+<p>Start a named session:</p>
+<pre><code class="language-bash">tmux new -s gamestudio</code></pre>
+<p>List running tmux sessions:</p>
+<pre><code class="language-bash">tmux ls</code></pre>
+<p>Re-open your session later:</p>
+<pre><code class="language-bash">tmux attach -t gamestudio</code></pre>
+<h2>Quick tmux Shortcuts</h2>
+<ul><li><strong><code>Ctrl + b</code> then <code>c</code></strong> — Open a new window (one for AI, one for Vite)</li><li><strong><code>Ctrl + b</code> then <code>n</code></strong> — Switch to the next window</li><li><strong><code>Ctrl + b</code> then <code>p</code></strong> — Switch to the previous window</li><li><strong><code>Ctrl + b</code> then <code>d</code></strong> — Detach safely while everything keeps running</li><li><strong><code>clear</code></strong> — Clean up messy text on the terminal screen</li></ul>
+      <p style="margin-top: 2rem;"><a href="/items/" class="btn btn-secondary">&larr; Back to Collection</a></p>
+    </div>
+  </main>
+  <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span aria-hidden="true">🎮</span>
+        <span>GameStudio by SamSeen</span>
+      </div>
+      <p class="footer-tagline">A cozy starter kit for making fast, fun games.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer Navigation">
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/changelog.html">Changelog</a>
+      <a href="https://ssg.samseen.dev" target="_blank" rel="noopener noreferrer">VanillaSSG ↗</a>
+      <a href="https://github.com/SamSeenX/GameStudio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-credit">
+      <span>&copy; 2026 GameStudio by SamSeen. Made with care for young builders.</span>
+    </p>
+    <div class="footer-legal">
+      <a href="https://github.com/SamSeenX/ZenIMG" target="_blank" rel="noopener noreferrer">ZenIMG ↗</a>
+      <a href="https://github.com/SamSeenX/GameStudio/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License ↗</a>
+    </div>
+  </div>
+</footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
