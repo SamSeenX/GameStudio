@@ -4,6 +4,7 @@
 
 export const NAV_ITEMS = [
   { label: 'Home', href: '/' },
+  { label: 'Guides', href: '/items/' },
   { label: 'About', href: '/about.html' },
   { label: 'Changelog', href: '/changelog.html' },
   { label: 'GitHub ↗', href: 'https://github.com/SamSeenX/GameStudio' }

@@ -5,7 +5,7 @@
     <link>https://gamestudio.samseen.dev</link>
     <description>Latest content and architecture updates from GameStudio by SamSeen.</description>
     <atom:link href="https://gamestudio.samseen.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 03:27:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:15:27 GMT</lastBuildDate>
     <item>
       <title><![CDATA[Zero Hydration Architecture]]></title>
       <link>https://gamestudio.samseen.dev/items/item-one/</link>
@@ -26,6 +26,27 @@
       <guid>https://gamestudio.samseen.dev/items/item-two/</guid>
       <description><![CDATA[A deep dive into static HTML crawling benefits, semantic landmark tags, and explicit dimensions to safeguard your AdSense revenue and Core Web Vitals.]]></description>
       <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Set Up Antigravity on Mobile & Tablet with tmux]]></title>
+      <link>https://gamestudio.samseen.dev/items/setup-antigravity-mobile/</link>
+      <guid>https://gamestudio.samseen.dev/items/setup-antigravity-mobile/</guid>
+      <description><![CDATA[Step-by-step beginner guide to installing Termux, tmux, Node.js, and Antigravity CLI on Android mobile or tablet to build Vite and Three.js games with GameStudio by SamSeen.]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Set Up Claude Code on Mobile & Tablet with tmux]]></title>
+      <link>https://gamestudio.samseen.dev/items/setup-claude-code-mobile/</link>
+      <guid>https://gamestudio.samseen.dev/items/setup-claude-code-mobile/</guid>
+      <description><![CDATA[Beginner-friendly guide to installing Termux, tmux, Node.js, and Claude Code CLI on Android mobile or tablet to build games with GameStudio by SamSeen.]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Set Up OpenCode on Mobile & Tablet with tmux]]></title>
+      <link>https://gamestudio.samseen.dev/items/setup-opencode-mobile/</link>
+      <guid>https://gamestudio.samseen.dev/items/setup-opencode-mobile/</guid>
+      <description><![CDATA[Complete beginner guide to installing Termux, tmux, Node.js, and OpenCode CLI on Android mobile or tablet to build Vite and Three.js games with GameStudio by SamSeen.]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

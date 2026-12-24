@@ -2,6 +2,15 @@
 
 Chronological record of milestones and changes.
 
+## [1.1.0] — Mobile & Tablet Agent Setup Guides (SEO Pages)
+
+### Added
+- 3 dedicated, SEO-indexed setup guide pages in `landing/content/items/`:
+  - `/items/setup-antigravity-mobile/` — Antigravity CLI with Termux & tmux
+  - `/items/setup-claude-code-mobile/` — Claude Code CLI with Termux & tmux
+  - `/items/setup-opencode-mobile/` — OpenCode CLI with Termux & tmux
+- Added `Guides` link in `landing/src/core/templates/nav.js` and a **Mobile & Tablet Setup Guides** section on `landing/index.html`
+
 ## [1.0.0] — Complete GameStudio Template Kit
 
 ### Added
