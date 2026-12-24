@@ -10,6 +10,8 @@ Defines what belongs in this project right now, what comes next, and what stays 
 - Keyboard input handler (WASD / Arrow keys + `F3` stats toggle)
 - Mobile on-screen controls (virtual analog joystick + tappable `Stats` and `Sound` buttons)
 - Guarded haptics helper (`src/systems/haptics.js`) and Web Audio API SFX synthesizer (`src/systems/audio.js`)
+- State machine (`src/core/gameState.js`), object pool (`src/systems/pool.js`), and hygiene checker (`scripts/check-template.js`)
+- Beginner game prompt gallery (`docs/PROMPT_IDEAS.md`) and 2D Canvas mini-guide (`docs/guides/CANVAS_2D.md`)
 - Cozy pastel landing page in `landing/` powered by [Vanilla SSG by SamSeen](https://ssg.samseen.dev) with a big **Play Now -> `/play/`** hero button
 - Combined web publishing build (`npm run build:web`) placing landing at `/` and game at `/play/`
 - On-screen FPS, frame time, draw call, and triangle counter (`F3`)
