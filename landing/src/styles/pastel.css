@@ -161,18 +161,38 @@ h1, h2, h3, .logo-text, .btn, .play-step__num {
 }
 
 .prose pre {
-  position: relative;
-  padding-right: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 14px 0 22px;
+  padding: 12px 14px;
+  background: var(--color-surface);
+  border: var(--card-border);
+  border-radius: 16px;
+  box-shadow: 0 3px 0 rgba(59, 46, 63, 0.06);
+  overflow-x: auto;
+}
+
+.prose pre code {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
 }
 
 .code-copy-btn {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  padding: 5px 12px;
+  flex-shrink: 0;
+  padding: 6px 14px;
   border-radius: 999px;
   border: 1.5px solid var(--color-border);
-  background: var(--color-surface);
+  background: var(--color-surface-alt);
   color: var(--color-ink);
   font-family: var(--font-display);
   font-size: 12px;
