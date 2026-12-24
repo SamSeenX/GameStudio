@@ -93,10 +93,41 @@ function initCopyTemplatePrompt() {
   });
 }
 
+function initCodeCopyButtons() {
+  const blocks = document.querySelectorAll('.prose pre');
+  blocks.forEach((pre) => {
+    const code = pre.querySelector('code');
+    if (!code || pre.querySelector('.code-copy-btn')) return;
+
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'code-copy-btn';
+    btn.textContent = 'Copy';
+    btn.setAttribute('aria-label', 'Copy command');
+
+    btn.addEventListener('click', async () => {
+      try {
+        await copyText(code.textContent.trim());
+      } catch {
+        // Ignore clipboard errors in restricted browsers
+      }
+      btn.textContent = 'Copied!';
+      btn.classList.add('is-copied');
+      setTimeout(() => {
+        btn.textContent = 'Copy';
+        btn.classList.remove('is-copied');
+      }, 1600);
+    });
+
+    pre.appendChild(btn);
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   themeManager.init();
   initMobileMenu();
   initCopyButtons();
   initCopyTemplatePrompt();
+  initCodeCopyButtons();
   initPlaybookDemo();
 });

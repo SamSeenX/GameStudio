@@ -159,3 +159,27 @@ h1, h2, h3, .logo-text, .btn, .play-step__num {
   font-weight: 700;
   margin-bottom: 10px;
 }
+
+.prose pre {
+  position: relative;
+  padding-right: 76px;
+}
+
+.code-copy-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1.5px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform var(--transition-fast), background var(--transition-fast);
+}
+
+.code-copy-btn:hover { transform: translateY(-1px); background: var(--color-mint); color: var(--color-mint-ink); }
+.code-copy-btn.is-copied { background: var(--color-mint); color: var(--color-mint-ink); }
