@@ -2,6 +2,13 @@
 
 Chronological record of milestones and changes.
 
+## [1.3.0] — iOS Coming Soon & Cloudflare Pages Publishing Guide
+
+### Added
+- Dedicated `/items/setup-ios-ipad/` **Coming Soon** page explaining the iOS/iPadOS roadmap honestly for beginners
+- Dedicated `/items/publish-cloudflare-pages/` step-by-step beginner guide for free Cloudflare Pages deployment using GitHub and the `deploy` branch
+- Added both guide cards to the landing page (`landing/index.html`)
+
 ## [1.2.0] — Linux, Termux & tmux Cheat Sheet
 
 ### Added

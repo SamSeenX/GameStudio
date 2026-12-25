@@ -36,7 +36,7 @@ Keep root minimal. Never drop stray notes, test files, loose assets, or scripts 
 
 ## Standard Plain-English Commands
 
-- **"run the game" / "start game"**: Check if a server is already running for this project. If not, start `npm run dev` (or preview if the user asks for the landing page) in the background. Immediately try to open the local URL in the default browser (`open <url>` on macOS, `start <url>` on Windows, `xdg-open <url>` on Linux). Always print the clickable URL in your reply as a fallback if auto-open fails.
+- **"run the game" / "start game"**: Always use Vite (`npm run dev`), NEVER Python (`python -m http.server`) or another static server (bare ES imports like `three` require Vite). If `node_modules/` is missing, run `npm install` first. Check if a server is already running for this project. If not, start `npm run dev` in the background. Immediately try to open the local URL in the default browser (`open <url>` on macOS, `start <url>` on Windows, `xdg-open <url>` on Linux). Always print the clickable URL in your reply as a fallback if auto-open fails.
 - **"stop the game"**: Stop the running background dev server cleanly.
 - **"save"**: Run `npm run check` (folder hygiene + 200-line rule) and `npm run build`. Commit on the active `feature/<name>` branch, merge into `main`, tag milestones (`v1.x.x`), and delete the feature branch. Push only if a GitHub remote is configured and requested.
 - **"save and deploy"**: Complete **"save"** on `main`, verify `npm run build:web` passes, fast-forward `main` into `deploy`, and push `origin/deploy` to trigger Cloudflare Pages. See `docs/guides/DEPLOYMENT.md`.
