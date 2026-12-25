@@ -48,7 +48,7 @@
     "@type": "Organization",
     "name": "GameStudio by SamSeen Community"
   },
-  "wordCount": 362,
+  "wordCount": 400,
   "timeRequired": "PT2M"
 }
 </script>
@@ -140,6 +140,10 @@
 <p>3. Launch Antigravity and follow the one-time browser sign-in prompt:</p>
 <pre><code class="language-bash">agy</code></pre>
 <p>Once signed in, <code>agy</code> is ready inside your <code>gamestudio</code> tmux session.</p>
+<h3>Resume Your Last Conversation</h3>
+<p>Instead of starting a brand-new chat every time you come back, continue right where you left off:</p>
+<pre><code class="language-bash">agy -c</code></pre>
+<p>Or, while inside Antigravity, type <strong><code>/resume</code></strong> to pick from your past sessions.</p>
 <p>If you are connecting over SSH from a tablet or phone to your computer, run <code>tmux new -s gamestudio</code> on the host machine first so your Antigravity session persists if your screen locks.</p>
 <h2>4. Clone GameStudio & Start Building</h2>
 <pre><code class="language-bash">git clone https://github.com/SamSeenX/GameStudio.git my-game
