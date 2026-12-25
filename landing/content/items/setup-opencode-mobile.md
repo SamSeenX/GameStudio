@@ -67,6 +67,20 @@ opencode
 
 If `opencode` still says `command not found`, close and reopen Termux to refresh your PATH.
 
+### Resume Your Last Conversation
+
+Instead of starting a brand-new chat every time you come back, continue right where you left off:
+
+```bash
+opencode -c
+```
+
+You can also use the full flag:
+
+```bash
+opencode --continue
+```
+
 ## 4. Clone GameStudio & Start Building
 
 ```bash

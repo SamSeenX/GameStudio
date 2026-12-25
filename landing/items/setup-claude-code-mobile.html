@@ -48,7 +48,7 @@
     "@type": "Organization",
     "name": "GameStudio by SamSeen Community"
   },
-  "wordCount": 308,
+  "wordCount": 345,
   "timeRequired": "PT2M"
 }
 </script>
@@ -140,6 +140,11 @@
 <p>Launch Claude Code and follow the one-time sign-in prompt (you will need a Claude account or Anthropic API key):</p>
 <pre><code class="language-bash">claude</code></pre>
 <p>If <code>claude</code> says <code>command not found</code>, close and reopen Termux (or run <code>source ~/.bashrc</code>) so your PATH updates.</p>
+<h3>Resume Your Last Conversation</h3>
+<p>Instead of starting a brand-new chat every time you come back, continue right where you left off:</p>
+<pre><code class="language-bash">claude -c</code></pre>
+<p>Or pick from your past sessions with:</p>
+<pre><code class="language-bash">claude --resume</code></pre>
 <h2>4. Clone GameStudio & Start Building</h2>
 <pre><code class="language-bash">git clone https://github.com/SamSeenX/GameStudio.git my-game
 cd my-game
