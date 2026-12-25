@@ -59,6 +59,16 @@ agy
 
 Once signed in, `agy` is ready inside your `gamestudio` tmux session.
 
+### Resume Your Last Conversation
+
+Instead of starting a brand-new chat every time you come back, continue right where you left off:
+
+```bash
+agy -c
+```
+
+Or, while inside Antigravity, type **`/resume`** to pick from your past sessions.
+
 If you are connecting over SSH from a tablet or phone to your computer, run `tmux new -s gamestudio` on the host machine first so your Antigravity session persists if your screen locks.
 
 ## 4. Clone GameStudio & Start Building
