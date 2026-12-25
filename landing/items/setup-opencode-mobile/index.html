@@ -48,7 +48,7 @@
     "@type": "Organization",
     "name": "GameStudio by SamSeen Community"
   },
-  "wordCount": 308,
+  "wordCount": 345,
   "timeRequired": "PT2M"
 }
 </script>
@@ -142,6 +142,11 @@
 <p>Launch OpenCode and choose your AI provider or sign in when prompted:</p>
 <pre><code class="language-bash">opencode</code></pre>
 <p>If <code>opencode</code> still says <code>command not found</code>, close and reopen Termux to refresh your PATH.</p>
+<h3>Resume Your Last Conversation</h3>
+<p>Instead of starting a brand-new chat every time you come back, continue right where you left off:</p>
+<pre><code class="language-bash">opencode -c</code></pre>
+<p>You can also use the full flag:</p>
+<pre><code class="language-bash">opencode --continue</code></pre>
 <h2>4. Clone GameStudio & Start Building</h2>
 <pre><code class="language-bash">git clone https://github.com/SamSeenX/GameStudio.git my-game
 cd my-game

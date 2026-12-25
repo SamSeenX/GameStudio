@@ -61,6 +61,20 @@ claude
 
 If `claude` says `command not found`, close and reopen Termux (or run `source ~/.bashrc`) so your PATH updates.
 
+### Resume Your Last Conversation
+
+Instead of starting a brand-new chat every time you come back, continue right where you left off:
+
+```bash
+claude -c
+```
+
+Or pick from your past sessions with:
+
+```bash
+claude --resume
+```
+
 ## 4. Clone GameStudio & Start Building
 
 ```bash
