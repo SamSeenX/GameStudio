@@ -39,19 +39,27 @@ To jump back in later:
 tmux attach -t gamestudio
 ```
 
-## 3. Install Claude Code CLI
+## 3. Install & Sign In to Claude Code (`claude`)
 
-Install Claude Code globally with npm:
+If you do not have Claude Code installed yet, install it globally with `npm` (included with Node.js from Step 2):
 
 ```bash
 npm install -g @anthropic-ai/claude-code
 ```
 
-Run it inside your project folder and complete sign-in:
+Verify it installed cleanly:
+
+```bash
+claude --version
+```
+
+Launch Claude Code and follow the one-time sign-in prompt (you will need a Claude account or Anthropic API key):
 
 ```bash
 claude
 ```
+
+If `claude` says `command not found`, close and reopen Termux (or run `source ~/.bashrc`) so your PATH updates.
 
 ## 4. Clone GameStudio & Start Building
 
