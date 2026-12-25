@@ -13,6 +13,11 @@ Help anyone (including complete beginners) build fast, fun, clean games using **
 3. `docs/SCOPE.md` — Active features, backlog, and out-of-scope boundaries
 4. `docs/CHANGELOG.md` — What has already been built
 
+## Always-On Coding Rules (Do Not Wait Until "save")
+
+- **200-line rule from line 1:** Plan and split every code file to stay **under 200 lines** *while writing it* (split proactively around ~180 lines). Do not wait for `"save"` or `npm run check` to fix oversized files.
+- **Vite is the default toolchain:** Always use **Vite** (`npm run dev`, `npm run build`, `npm run build:web`) as the standard method for running, preflight testing, bundling, and deploying so bare ES imports like `three` work reliably.
+
 Also consult these guides when relevant:
 - `docs/guides/PROCEDURAL_MAPS.md` — Seeded PRNG, noise, multi-noise (fBm), biomes, chunk loading/unloading
 - `docs/guides/PRO_TECHNIQUES.md` — Culling, instancing, object pooling, juice, coyote time, haptics, Web Audio API SFX, state machines
@@ -36,7 +41,7 @@ Keep root minimal. Never drop stray notes, test files, loose assets, or scripts 
 
 ## Standard Plain-English Commands
 
-- **"run the game" / "start game"**: Always use Vite (`npm run dev`), NEVER Python (`python -m http.server`) or another static server (bare ES imports like `three` require Vite). If `node_modules/` is missing, run `npm install` first. Check if a server is already running for this project. If not, start `npm run dev` in the background. Immediately try to open the local URL in the default browser (`open <url>` on macOS, `start <url>` on Windows, `xdg-open <url>` on Linux). Always print the clickable URL in your reply as a fallback if auto-open fails.
+- **"run the game" / "start game"**: Use **Vite (`npm run dev`)** as the standard, preferred method (bare ES imports like `three` need Vite to work reliably). If `node_modules/` is missing, run `npm install` first. Check if a server is already running for this project. If not, start `npm run dev` in the background. Immediately try to open the local URL in the default browser (`open <url>` on macOS, `start <url>` on Windows, `xdg-open <url>` on Linux). Always print the clickable URL in your reply as a fallback if auto-open fails.
 - **"stop the game"**: Stop the running background dev server cleanly.
 - **"save"**: Run `npm run check` (folder hygiene + 200-line rule) and `npm run build`. Commit on the active `feature/<name>` branch, merge into `main`, tag milestones (`v1.x.x`), and delete the feature branch. Push only if a GitHub remote is configured and requested.
 - **"save and deploy"**: Complete **"save"** on `main`, verify `npm run build:web` passes, fast-forward `main` into `deploy`, and push `origin/deploy` to trigger Cloudflare Pages. See `docs/guides/DEPLOYMENT.md`.
