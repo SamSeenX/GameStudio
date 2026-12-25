@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publish Your Game Free on Cloudflare Pages | VanillaSSG</title>
+  <meta name="description" content="Detailed beginner-friendly tutorial showing how to publish a GameStudio by SamSeen game for free on Cloudflare Pages by importing the deploy branch from GitHub.">
+    <!-- Search Engine Directives -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+
+  <!-- Canonical & OpenGraph -->
+  <meta property="og:site_name" content="GameStudio by SamSeen">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Publish Your Game Free on Cloudflare Pages | VanillaSSG">
+  <meta property="og:description" content="Detailed beginner-friendly tutorial showing how to publish a GameStudio by SamSeen game for free on Cloudflare Pages by importing the deploy branch from GitHub.">
+  <meta property="og:url" content="https://gamestudio.samseen.dev/items/publish-cloudflare-pages/">
+  <meta property="og:image" content="https://gamestudio.samseen.dev/og-thumbnail.png">
+  <meta property="og:image:width" content="256">
+  <meta property="og:image:height" content="256">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="GameStudio by SamSeen Emblem">
+
+  <!-- Twitter Compact Card (Side-by-Side Thumbnail) -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Publish Your Game Free on Cloudflare Pages | VanillaSSG">
+  <meta name="twitter:description" content="Detailed beginner-friendly tutorial showing how to publish a GameStudio by SamSeen game for free on Cloudflare Pages by importing the deploy branch from GitHub.">
+  <meta name="twitter:image" content="https://gamestudio.samseen.dev/og-thumbnail.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script>(function(){var b={paper:'#f4f3ef',expressive:'#eef4f2',graphite:'#111518'},c={paper:'light',expressive:'light',graphite:'dark'},t='paper';try{var s=localStorage.getItem('app-theme');if(s&&b[s])t=s;else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='graphite';}catch(e){}var r=document.documentElement;r.dataset.ui=t;r.style.backgroundColor=b[t];r.style.colorScheme=c[t];})();</script>
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="canonical" href="https://gamestudio.samseen.dev/items/publish-cloudflare-pages/">
+
+  <!-- Agentic Resource Discovery & LLM Directives -->
+  <link rel="ard" type="application/json" href="https://gamestudio.samseen.dev/.well-known/ard.json">
+  <link rel="alternate" type="text/plain" href="https://gamestudio.samseen.dev/llms.txt" title="LLM Content Manifest">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Publish Your Game Free on Cloudflare Pages",
+  "description": "Detailed beginner-friendly tutorial showing how to publish a GameStudio by SamSeen game for free on Cloudflare Pages by importing the deploy branch from GitHub.",
+  "datePublished": "2026-12-24",
+  "mainEntityOfPage": "https://gamestudio.samseen.dev/items/publish-cloudflare-pages/",
+  "author": {
+    "@type": "Organization",
+    "name": "GameStudio by SamSeen Community"
+  },
+  "wordCount": 572,
+  "timeRequired": "PT3M"
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://gamestudio.samseen.dev/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Items",
+      "item": "https://gamestudio.samseen.dev/items/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Publish Your Game Free on Cloudflare Pages",
+      "item": "https://gamestudio.samseen.dev/items/publish-cloudflare-pages/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="header-container">
+    <a href="/" class="brand-logo" aria-label="GameStudio by SamSeen Home">
+      <span aria-hidden="true" style="font-size: 20px;">🎮</span>
+      <span class="logo-text">GameStudio</span>
+    </a>
+    <nav id="site-nav" class="site-nav" aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li><a href="/items/" class="nav-link active" aria-current="page">Guides</a></li>
+        <li><a href="/about.html" class="nav-link">About</a></li>
+        <li><a href="/changelog.html" class="nav-link">Changelog</a></li>
+        <li><a href="https://github.com/SamSeenX/GameStudio" class="nav-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="theme-switcher-pill" role="group" aria-label="Pastel Theme Switcher">
+        <button type="button" class="theme-swatch-btn" data-theme="paper" title="Peach Cream" aria-label="Switch to Peach Cream theme" aria-pressed="true" style="--swatch-bg: #ffd6ba; --swatch-accent: #e86387;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="expressive" title="Mint Matcha" aria-label="Switch to Mint Matcha theme" aria-pressed="false" style="--swatch-bg: #c6f3df; --swatch-accent: #2ea87f;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="graphite" title="Lavender Cloud" aria-label="Switch to Lavender Cloud theme" aria-pressed="false" style="--swatch-bg: #e8dfff; --swatch-accent: #7f63d8;"></button>
+      </div>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </div>
+</header>
+  <main class="container">
+    <article class="page-header">
+      <div style="display: flex; gap: 0.75rem; align-items: center; margin-bottom: 0.5rem;">
+        <span class="badge" style="color: var(--accent); font-weight: 600; text-transform: uppercase; font-size: 0.85rem;">Deployment</span>
+        <span style="color: var(--text-secondary); font-size: 0.85rem;">&bull;</span>
+        <span style="color: var(--text-secondary); font-size: 0.85rem;">3 min read</span>
+      </div>
+      <h1>Publish Your Game Free on Cloudflare Pages</h1>
+      <p style="color: var(--text-secondary);">Step-by-step beginner guide to putting your GameStudio game online for free using GitHub and the deploy branch.</p>
+    </article>
+    <div class="prose">
+      <p>Put your game on a real shareable website link for <strong>$0/month</strong> with <strong>Cloudflare Pages</strong> (free tier includes unlimited bandwidth and fast global hosting).</p>
+<p>This guide uses the <strong>dual-branch setup</strong> built into <strong>GameStudio by SamSeen</strong>:<br><ul><li><strong><code>main</code> branch</strong> — Your safe everyday workspace. Saving here <strong>never</strong> triggers a website rebuild.</li><li><strong><code>deploy</code> branch</strong> — Your live website branch. Cloudflare Pages only publishes when you update <code>deploy</code> (by saying <strong>"save and deploy"</strong>).</li></ul></p>
+<h2>Step 1: Make Sure Your Game Is on GitHub</h2>
+<p>1. Create a free account at <strong>github.com</strong> if you do not have one yet.<br>2. Push your game repository to GitHub (if you created it from the template on GitHub, it is already there).<br>3. Double-check that your repo has a <strong><code>main</code></strong> branch.</p>
+<h2>Step 2: Create the <code>deploy</code> Branch (One Time Only)</h2>
+<p>In your terminal (or ask your AI agent <strong>"create my deploy branch"</strong>), run:</p>
+<pre><code class="language-bash">git checkout -b deploy main</code></pre>
+<p>Push that new <code>deploy</code> branch to GitHub:</p>
+<pre><code class="language-bash">git push -u origin deploy</code></pre>
+<p>Switch back to <code>main</code> so you keep working safely there:</p>
+<pre><code class="language-bash">git checkout main</code></pre>
+<p>Now GitHub has both <strong><code>main</code></strong> and <strong><code>deploy</code></strong>.</p>
+<h2>Step 3: Create a Free Cloudflare Account</h2>
+<p>1. Open <strong>dash.cloudflare.com</strong> in your browser.<br>2. Sign up for a <strong>free</strong> account and verify your email.<br>3. No credit card is needed for Cloudflare Pages.</p>
+<h2>Step 4: Connect Your GitHub Repo to Cloudflare Pages</h2>
+<p>1. In the left sidebar of the Cloudflare Dashboard, click <strong>Workers & Pages</strong>.<br>2. Click the blue <strong>Create</strong> button.<br>3. Switch to the <strong>Pages</strong> tab.<br>4. Click <strong>Connect to Git</strong> and choose <strong>GitHub</strong>.<br>5. Approve Cloudflare to see your game repository, select your repo, and click <strong>Begin setup</strong>.</p>
+<h2>Step 5: Enter the Exact Build Settings</h2>
+<p>Fill in the form with these exact values:<br><ul><li><strong>Project name:</strong> Any short name you like (for example <code>my-cool-game</code>)</li><li><strong>Production branch:</strong> <code>deploy</code> <em>(important — pick <code>deploy</code>, not <code>main</code>)</em></li><li><strong>Framework preset:</strong> <code>None</code></li><li><strong>Build command:</strong> <code>npm run build:web</code></li><li><strong>Build output directory:</strong> <code>dist</code></li><li><strong>Root directory:</strong> Leave blank</li></ul></p>
+<p>Click <strong>Save and Deploy</strong>.</p>
+<p>Cloudflare will build your cozy landing page at <code>/</code> and your playable game at <code>/play/</code>. In about 1 to 2 minutes, you will get a free live link like <code>https://my-cool-game.pages.dev</code>!</p>
+<p>> Want <strong>only</strong> the game at <code>/</code> with no landing page? Change the <strong>Build command</strong> to <code>npm run build</code>.</p>
+<h2>Step 6: Optional — Turn Off Extra Preview Builds</h2>
+<p>By default, Cloudflare builds previews for every branch push. To keep things super clean and save build minutes:</p>
+<p>1. Open your project in <strong>Workers & Pages</strong>.<br>2. Go to <strong>Settings</strong> → <strong>Builds & deployments</strong>.<br>3. Under <strong>Preview deployments</strong>, choose <strong>None</strong> (only <code>deploy</code> will build).</p>
+<h2>Step 7: Updating Your Live Game Later</h2>
+<p>Whenever you finish a new feature and want players to see it online:</p>
+<p>1. Tell your AI agent <strong>"save and deploy"</strong>, or run manually:</p>
+<pre><code class="language-bash">git checkout deploy &amp;&amp; git merge --ff-only main &amp;&amp; git push origin deploy &amp;&amp; git checkout main</code></pre>
+<p>2. Cloudflare Pages automatically detects the push to <code>deploy</code> and updates your live link in under 2 minutes.</p>
+<h2>Troubleshooting Quick Checks</h2>
+<ul><li><strong>Blank page on <code>/play/</code>?</strong> Make sure <strong>Build command</strong> is <code>npm run build:web</code> (not <code>npm run build</code>).</li><li><strong>Site did not update?</strong> Check that you pushed to <strong><code>deploy</code></strong>, not just <code>main</code>.</li><li><strong>Want your own <code>.com</code> or <code>.dev</code> domain?</strong> Open your project in Cloudflare Pages → <strong>Custom domains</strong> → <strong>Set up a custom domain</strong>.</li></ul>
+      <p style="margin-top: 2rem;"><a href="/items/" class="btn btn-secondary">&larr; Back to Collection</a></p>
+    </div>
+  </main>
+  <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span aria-hidden="true">🎮</span>
+        <span>GameStudio by SamSeen</span>
+      </div>
+      <p class="footer-tagline">A cozy starter kit for making fast, fun games.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer Navigation">
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/changelog.html">Changelog</a>
+      <a href="https://ssg.samseen.dev" target="_blank" rel="noopener noreferrer">VanillaSSG ↗</a>
+      <a href="https://github.com/SamSeenX/GameStudio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-credit">
+      <span>&copy; 2026 GameStudio by SamSeen. Made with care for young builders.</span>
+    </p>
+    <div class="footer-legal">
+      <a href="https://github.com/SamSeenX/ZenIMG" target="_blank" rel="noopener noreferrer">ZenIMG ↗</a>
+      <a href="https://github.com/SamSeenX/GameStudio/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License ↗</a>
+    </div>
+  </div>
+</footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

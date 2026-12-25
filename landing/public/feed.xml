@@ -5,7 +5,7 @@
     <link>https://gamestudio.samseen.dev</link>
     <description>Latest content and architecture updates from GameStudio by SamSeen.</description>
     <atom:link href="https://gamestudio.samseen.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 04:36:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:43:46 GMT</lastBuildDate>
     <item>
       <title><![CDATA[Zero Hydration Architecture]]></title>
       <link>https://gamestudio.samseen.dev/items/item-one/</link>
@@ -35,6 +35,13 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title><![CDATA[Publish Your Game Free on Cloudflare Pages]]></title>
+      <link>https://gamestudio.samseen.dev/items/publish-cloudflare-pages/</link>
+      <guid>https://gamestudio.samseen.dev/items/publish-cloudflare-pages/</guid>
+      <description><![CDATA[Detailed beginner-friendly tutorial showing how to publish a GameStudio by SamSeen game for free on Cloudflare Pages by importing the deploy branch from GitHub.]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Set Up Antigravity on Mobile & Tablet with tmux]]></title>
       <link>https://gamestudio.samseen.dev/items/setup-antigravity-mobile/</link>
       <guid>https://gamestudio.samseen.dev/items/setup-antigravity-mobile/</guid>
@@ -46,6 +53,13 @@
       <link>https://gamestudio.samseen.dev/items/setup-claude-code-mobile/</link>
       <guid>https://gamestudio.samseen.dev/items/setup-claude-code-mobile/</guid>
       <description><![CDATA[Beginner-friendly guide to installing Termux, tmux, Node.js, and Claude Code CLI on Android mobile or tablet to build games with GameStudio by SamSeen.]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[iPhone & iPad Setup Guide (Coming Soon)]]></title>
+      <link>https://gamestudio.samseen.dev/items/setup-ios-ipad/</link>
+      <guid>https://gamestudio.samseen.dev/items/setup-ios-ipad/</guid>
+      <description><![CDATA[Coming soon guide for building GameStudio by SamSeen games on iPhone and iPad without complicated cloud server setup.]]></description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

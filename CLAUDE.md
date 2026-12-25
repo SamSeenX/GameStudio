@@ -8,4 +8,4 @@ Quick reminders:
 - Default to **Vite + Three.js** (pure Canvas only if user asks for 2D).
 - Target **60 FPS** with culling, chunk unloading, instancing, pooling, and proper `.dispose()`.
 - Use **ZenIMG** (`https://github.com/SamSeenX/ZenIMG`) for 2D graphics, icons, sprites, and textures.
-- On **"start game" / "run the game"**, start the server, try opening the URL in the browser automatically, and include the clickable URL as a fallback.
+- On **"start game" / "run the game"**, run `npm install` if `node_modules/` is missing, always start Vite with `npm run dev` (never Python `http.server`), try opening the URL in the browser automatically, and include the clickable URL as a fallback.
