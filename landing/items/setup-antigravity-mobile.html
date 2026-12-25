@@ -48,7 +48,7 @@
     "@type": "Organization",
     "name": "GameStudio by SamSeen Community"
   },
-  "wordCount": 300,
+  "wordCount": 362,
   "timeRequired": "PT2M"
 }
 </script>
@@ -132,9 +132,14 @@
 <pre><code class="language-bash">tmux new -s gamestudio</code></pre>
 <p>To re-open your session anytime later:</p>
 <pre><code class="language-bash">tmux attach -t gamestudio</code></pre>
-<h2>3. Install & Sign In to Antigravity</h2>
-<p>Follow the official Antigravity CLI setup for your OS/environment, then launch it inside your tmux session:</p>
+<h2>3. Install & Sign In to Antigravity (<code>agy</code>)</h2>
+<p>Antigravity is Google's AI coding agent for your terminal. If you do not have <code>agy</code> installed yet:</p>
+<p>1. Check if it is already installed:</p>
+<pre><code class="language-bash">agy --version</code></pre>
+<p>2. If you see <code>command not found</code>, install it using Google Antigravity's official CLI installer for your platform (Linux/macOS/Termux) from your Antigravity account/docs page, then restart your terminal.</p>
+<p>3. Launch Antigravity and follow the one-time browser sign-in prompt:</p>
 <pre><code class="language-bash">agy</code></pre>
+<p>Once signed in, <code>agy</code> is ready inside your <code>gamestudio</code> tmux session.</p>
 <p>If you are connecting over SSH from a tablet or phone to your computer, run <code>tmux new -s gamestudio</code> on the host machine first so your Antigravity session persists if your screen locks.</p>
 <h2>4. Clone GameStudio & Start Building</h2>
 <pre><code class="language-bash">git clone https://github.com/SamSeenX/GameStudio.git my-game

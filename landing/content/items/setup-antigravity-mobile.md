@@ -39,13 +39,25 @@ To re-open your session anytime later:
 tmux attach -t gamestudio
 ```
 
-## 3. Install & Sign In to Antigravity
+## 3. Install & Sign In to Antigravity (`agy`)
 
-Follow the official Antigravity CLI setup for your OS/environment, then launch it inside your tmux session:
+Antigravity is Google's AI coding agent for your terminal. If you do not have `agy` installed yet:
+
+1. Check if it is already installed:
+
+```bash
+agy --version
+```
+
+2. If you see `command not found`, install it using Google Antigravity's official CLI installer for your platform (Linux/macOS/Termux) from your Antigravity account/docs page, then restart your terminal.
+
+3. Launch Antigravity and follow the one-time browser sign-in prompt:
 
 ```bash
 agy
 ```
+
+Once signed in, `agy` is ready inside your `gamestudio` tmux session.
 
 If you are connecting over SSH from a tablet or phone to your computer, run `tmux new -s gamestudio` on the host machine first so your Antigravity session persists if your screen locks.
 

@@ -39,19 +39,33 @@ To re-attach after switching apps or restarting your terminal:
 tmux attach -t gamestudio
 ```
 
-## 3. Install OpenCode CLI
+## 3. Install & Sign In to OpenCode (`opencode`)
 
-Install OpenCode using the official installer script:
+If you do not have OpenCode installed yet, run the official installer script:
 
 ```bash
 curl -fsSL https://opencode.ai/install | bash
 ```
 
-Restart your shell or reload your profile, then launch OpenCode:
+Reload your shell so your terminal finds the new `opencode` command:
+
+```bash
+source ~/.bashrc
+```
+
+Verify it installed cleanly:
+
+```bash
+opencode --version
+```
+
+Launch OpenCode and choose your AI provider or sign in when prompted:
 
 ```bash
 opencode
 ```
+
+If `opencode` still says `command not found`, close and reopen Termux to refresh your PATH.
 
 ## 4. Clone GameStudio & Start Building
 

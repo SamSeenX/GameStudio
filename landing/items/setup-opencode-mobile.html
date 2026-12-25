@@ -48,7 +48,7 @@
     "@type": "Organization",
     "name": "GameStudio by SamSeen Community"
   },
-  "wordCount": 258,
+  "wordCount": 308,
   "timeRequired": "PT2M"
 }
 </script>
@@ -132,11 +132,16 @@
 <pre><code class="language-bash">tmux new -s gamestudio</code></pre>
 <p>To re-attach after switching apps or restarting your terminal:</p>
 <pre><code class="language-bash">tmux attach -t gamestudio</code></pre>
-<h2>3. Install OpenCode CLI</h2>
-<p>Install OpenCode using the official installer script:</p>
+<h2>3. Install & Sign In to OpenCode (<code>opencode</code>)</h2>
+<p>If you do not have OpenCode installed yet, run the official installer script:</p>
 <pre><code class="language-bash">curl -fsSL https://opencode.ai/install | bash</code></pre>
-<p>Restart your shell or reload your profile, then launch OpenCode:</p>
+<p>Reload your shell so your terminal finds the new <code>opencode</code> command:</p>
+<pre><code class="language-bash">source ~/.bashrc</code></pre>
+<p>Verify it installed cleanly:</p>
+<pre><code class="language-bash">opencode --version</code></pre>
+<p>Launch OpenCode and choose your AI provider or sign in when prompted:</p>
 <pre><code class="language-bash">opencode</code></pre>
+<p>If <code>opencode</code> still says <code>command not found</code>, close and reopen Termux to refresh your PATH.</p>
 <h2>4. Clone GameStudio & Start Building</h2>
 <pre><code class="language-bash">git clone https://github.com/SamSeenX/GameStudio.git my-game
 cd my-game
